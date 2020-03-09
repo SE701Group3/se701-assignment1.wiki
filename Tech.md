@@ -1,1 +1,0 @@
-Welcome to the tech page for se701-group6
