@@ -6,3 +6,4 @@
 * Tech
     * [Backend](https://github.com/se701-group6/se701-assignment1/wiki/Backend)
     * Frontend
+    * [DevOps](https://github.com/se701-group6/se701-assignment1/wiki/DevOps)
