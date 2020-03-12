@@ -128,7 +128,7 @@ POST /api/post/{id}/comment<br>
 Body:<br>
 ```
 {
-  "id": 11,
+  "parent_id": 11,
   "body": "Bye world!",
   "sender_created_at" : "2020-03-12T03:26:09.094Z"
 }
