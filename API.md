@@ -63,3 +63,39 @@ Response:<br>
 {<br>
   "response": "ok"<br>
 }
+
+# /api/post/{id}<br>
+Method : GET<br>
+Purpose: Use this API to fetch a single post in detail, including it's comments.<br>
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|id|Integer|The selected post's ID|
+|title|String|The title of the selected post|
+|body|String|The body of the selected post|
+|date_created|String of Float unix time|The local time of the user when the post is created|
+|comments|array of next|A list of comments with the following fields:|
+|comments.id|Integer|The comment ID|
+|comments.body|String|The body of the comment|
+|comments.date_created|String of Float unix time|The local time of the user when the comment is created|
+|response|String|Says ‘ok’ if request ok, or ‘error’ if not|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+GET /api/post/{id}<br>
+
+Response:<br>
+{<br>
+   "id": 426<br>
+   "title": "...",<br>
+   "body": "....",<br>
+   "date_created": "1556930832.311930"<br>
+   "comments": [<br>
+    {<br>
+      "id": 1<br>
+      "body": "....",<br>
+      "date_created": "1556930976.311930"<br>
+    }<br>
+  ],<br>
+  "response": "ok"<br>
+}
