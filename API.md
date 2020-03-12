@@ -11,7 +11,7 @@ Return Parameters:
 |post.id|Integer|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
-|post.date_created|String of Float unix time|The local time of the user when this post was created|
+|post.date_created|String of ISO time|The local time of the user when this post was created|
 |response|String|Says ‘ok’ if request ok, or ‘error’ if not
 |message (optional)|String|Contains error message (if applicable)|
 
@@ -19,30 +19,31 @@ _Example_:<br>
 GET /api/post
 
 Response:<br>
-{<br>
-   "posts": [<br>
-    {<br>
-      "id": 426<br>
-      "title": "...",<br>
-      "body": "....",<br>
-      "date_created": "1556930832.311930"<br>
-    }<br>
-  ],<br>
-  "response": "ok"<br>
+```
+{
+   "posts": [
+    {
+      "id": 426,
+      "title": "...",
+      "body": "....",
+      "date_created": "2020-03-12T03:26:09.094Z"
+    }
+  ],
+  "response": "ok"
 }
-
+```
 
 
 # /api/post/create<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new post to the server.<br>
-Send parameters<br>
 
+Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |title|String|The title of the post|
 |body|String|The body of the post.|
-|sender_created_at|String of Float unix time|The local time of the user when this post was created|
+|sender_created_at|String of ISO time|The local time of the user when this post was created|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -52,32 +53,39 @@ Return parameters:
 
 _Example:_<br>
 POST /api/post/create<br>
+
 Body:<br>
-{<br>
-  "title": "First post"<br>
-  "body": "Hello world!",<br>
-  "sender_created_at" : "1556931977.0179243",<br>
+```
+{
+  "title": "First post",
+  "body": "Hello world!",
+  "sender_created_at" : "2020-03-12T03:26:09.094Z"
 }
+```
 
 Response:<br>
-{<br>
-  "response": "ok"<br>
+```
+{
+  "response": "ok"
 }
+```
 
 # /api/post/{id}<br>
 Method : GET<br>
 Purpose: Use this API to fetch a single post in detail, including it's comments.<br>
+
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |id|Integer|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
-|date_created|String of Float unix time|The local time of the user when the post is created|
+|date_created|String of ISO time|The local time of the user when the post is created|
 |comments|array of next|A list of comments with the following fields:|
 |comments.id|Integer|The comment ID|
 |comments.body|String|The body of the comment|
-|comments.date_created|String of Float unix time|The local time of the user when the comment is created|
+|comments.date_created|String of ISO time|The local time of the user when the comment is created|
+|comment.children|Array of comment objects|A list of comment objects in response to a comment|
 |response|String|Says ‘ok’ if request ok, or ‘error’ if not|
 |message (optional)|String|Contains error message (if applicable)|
 
@@ -85,31 +93,34 @@ _Example:_<br>
 GET /api/post/{id}<br>
 
 Response:<br>
-{<br>
-   "id": 426<br>
-   "title": "...",<br>
-   "body": "....",<br>
-   "date_created": "1556930832.311930"<br>
-   "comments": [<br>
-    {<br>
-      "id": 1<br>
-      "body": "....",<br>
-      "date_created": "1556930976.311930"<br>
-    }<br>
-  ],<br>
-  "response": "ok"<br>
+```
+{
+   "id": 426,
+   "title": "...",
+   "body": "....",
+   "date_created": "2020-03-12T03:26:09.094Z",
+   "comments": [
+    {
+      "id": 1,
+      "body": "....",
+      "date_created": "2020-03-12T07:54:15.094Z",
+      "children": [array of comment objects]
+    }
+  ],
+  "response": "ok"
 }
+```
 
 # /api/post/{id}/comment<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new comment to the server.<br>
-Send parameters<br>
 
+Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |id|Integer|The ID of the post|
 |body|String|The body of the comment.|
-|sender_created_at|String of Float unix time|The local time of the user when this comment was created|
+|sender_created_at|String of ISO time|The local time of the user when this comment was created|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -119,14 +130,19 @@ Return parameters:
 
 _Example:_<br>
 POST /api/post/{id}/comment<br>
+
 Body:<br>
-{<br>
-  "id": 426<br>
-  "body": "Bye world!",<br>
-  "sender_created_at" : "1556954389.0179243",<br>
+```
+{
+  "id": 426,
+  "body": "Bye world!",
+  "sender_created_at" : "2020-03-12T03:26:09.094Z"
 }
+```
 
 Response:<br>
-{<br>
-  "response": "ok"<br>
+```
+{
+  "response": "ok"
 }
+```
