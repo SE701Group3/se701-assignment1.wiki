@@ -12,7 +12,6 @@ Return Parameters:
 |post.title|String|The post title|
 |post.body|String|The post body|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
-|response|Integer|Provides the status code of the request|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
@@ -25,11 +24,10 @@ Response:<br>
     {
       "id": 426,
       "title": "...",
-      "body": "....",
+      "body": "...",
       "date_created": "2020-03-12T03:26:09.094Z"
     }
-  ],
-  "response": 200
+  ]
 }
 ```
 
@@ -48,7 +46,6 @@ Send parameters:
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|response|Integer|Provides the status code of the request|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
@@ -66,7 +63,7 @@ Body:<br>
 Response:<br>
 ```
 {
-  "response": 200
+  "message": "..."
 }
 ```
 
@@ -86,7 +83,6 @@ Return parameters:
 |comments.body|String|The body of the comment|
 |comments.date_created|String of ISO time|The local time of the user when the comment is created|
 |comment.children|Array of comment objects|A list of comment objects in response to a comment|
-|response|Integer|Provides the status code of the request|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
@@ -106,8 +102,7 @@ Response:<br>
       "date_created": "2020-03-12T07:54:15.094Z",
       "children": [array of comment objects]
     }
-  ],
-  "response": 200
+  ]
 }
 ```
 
@@ -125,7 +120,6 @@ Send parameters:
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|response|Integer|Provides the status code of the request|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
@@ -143,6 +137,6 @@ Body:<br>
 Response:<br>
 ```
 {
-  "response": 200
+  "message": "..."
 }
 ```
