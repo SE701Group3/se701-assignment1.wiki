@@ -118,7 +118,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/post/create<br>
+POST /api/post/{id}/comment<br>
 Body:<br>
 {<br>
   "id": 426<br>
