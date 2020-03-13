@@ -1,5 +1,3 @@
-API will go here<br>
-
 # /api/post<br>
 Method: GET<br>
 Purpose: Use this API to load all posts stored on the server.<br>
