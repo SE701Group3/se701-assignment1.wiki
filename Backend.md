@@ -1,7 +1,7 @@
 #  Prerequisites
 Please have the following software installed on your computer before following any further steps
 
-**[NodeJS](https://nodejs.org/en/)**: Used to run our Javascript code
+**[NodeJS](https://nodejs.org/en/)**: Used to run our Javascript code. Note that you'll need a newer version of NodeJS (recommended v12+).
 
 **[MongoDB](https://docs.mongodb.com/manual/administration/install-community/)**: A NoSQL database that the application uses. Please follow all the instructions in the link provided for your specific OS.
 
