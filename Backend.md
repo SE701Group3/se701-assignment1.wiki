@@ -15,3 +15,53 @@ Please have the following software installed on your computer before following a
    ![](https://i.imgur.com/VrzbExm.png)
 
 Note: You can test any of the API endpoints using a tool like [Postman](https://www.postman.com/) or [cURL](https://curl.haxx.se/)
+
+# Unit tests
+## Overview
+The backend uses the jest testing framework as well as the jest-mongodb preset. The preset allow our tests to use an in-memory MongoDB ([mongodb-memory-server](https://github.com/nodkz/mongodb-memory-server)). As a result, we no longer are dependent on a local or deployed instance of MongoDB running when executing our tests. Additionally, it allows us to spin up multiple `mongod` processes (each around 7 mb) which means tests can be run in parallel (and in isolation from one another).
+
+## Running tests
+Note: To ensure that the tests use the in-memory database, make sure a local instance of MongoDB is **not** running
+1. Run `npm test` 
+
+## Writing tests
+The backend is set up for both unit and integration tests. Unit tests are used to test if our Models are correct (i.e Is the correct field validation being performed), while integration tests are used to see if our API's are performing the their specified functionality (i.e testing the GET /posts endpoint). 
+
+* Unit tests are can be found in `/tests/model`
+* Integration tests can be found in `/tests/integration`
+
+For both unit and integration tests, you should include require `src/db/index.js` and set up the database in the test case as follows
+
+```
+process.env.NODE_ENV = "test";
+const db = require("../../src/db");
+
+describe("Test name", () => {
+  beforeAll(async done => {
+    db.connect()
+      .then(() => done())
+      .catch(err => done(err));
+  });
+
+  afterAll(async done => {
+    db.close()
+      .then(() => done())
+      .catch(err => done(err));
+  });
+
+
+})
+```
+
+It is important that you include `process.env.NODE_ENV = "test"` as NODE_ENV is used to determine what database connection to make (in this case, we want it to be the in-memory db)
+
+### Integration
+* A integration test should verify that an API performs is specified behavior. You should check the returned status code and response body, given various different inputs.
+* Integration tests should use the `supertest` iibrary. You can call any API as follows 
+```
+await supertest(app).post("/posts").send(postData)
+```
+
+### Unit tests
+* A unit test should verify that a Model behaves as expected. You should check that they can be created, retrieved, updated and deleted as expected- as well as ensuring all validation is performed correctly.
+
