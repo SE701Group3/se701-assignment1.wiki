@@ -21,3 +21,8 @@ Please have the following software installed on your computer before following a
 4. If there are formatting issues, run `npm run lint-fix` and the linter will try to fix the ones it can fix.
 
 # Tests
+
+# Troubleshooting
+
+**I'm getting weird linting errors that doesn't make sense. The error ends with `import/no-named-as-default`.**  
+There seems to be a weird problem where the linter still sees an older version of your code. When that happens, running `npm ci` to reinstall the tools and clear their cache seems to fix the problem.
