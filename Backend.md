@@ -9,8 +9,12 @@ Please have the following software installed on your computer before following a
 1. Navigate into `se701-assignment/server` in your terminal
 2. Run `npm install` to install the dependencies for this project
 3. Start the MongoDB database locally. You can find instructions on their website for [Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition), [Mac](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition) and [Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
-4. In a separate terminal tab to where you started MongoDB, run `npm run start`
-5. If everything is successful, you should see the following message 🎉🎉
+4. Create the `/server/.env` file with the following contents if it doesn't already exist:
+   ```
+   DATABASE_URL=mongodb://127.0.0.1:27017/
+   ```
+5. In a separate terminal tab to where you started MongoDB, run `npm run start`
+6. If everything is successful, you should see the following message 🎉🎉
 
    ![](https://i.imgur.com/VrzbExm.png)
 
