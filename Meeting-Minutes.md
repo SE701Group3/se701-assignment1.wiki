@@ -15,6 +15,7 @@ Members Absent: Joseph, Rodger, Angela, Tyger, Andrew, James
  *  MongoDB recommended because it is widely supported as compared to SQL
  * Add, get and delete posts functionality
 
+  
 Workflow:  
  * From user POV:  
      * Login (feature for later, anon for the time being)  
@@ -23,6 +24,7 @@ Workflow:
          * ability to create a comment (create body) ---- /post/(id)/comments  
      * Create a post (API) - title, body, id assignment as it is not in DB     
 
+ 
 Task Allocation:  
 Everyone needs to be writing unit tests for their code. Testing done using 'Jest'
  * Backend (4 to 5 people): Andrew, Grun Wua, Kazuki, Thomas, Tyger, Rodger
@@ -44,6 +46,7 @@ Everyone needs to be writing unit tests for their code. Testing done using 'Jest
      * Code standards
      * ReadMe  
 
+  
 Other Details/Tasks:
  * Detailed API spec (due Friday 13th March) - Backend Team
      * Should go onto Wiki
@@ -56,10 +59,9 @@ Other Details/Tasks:
      * MIT
  * Code of Conduct:
      * Wiki Team to create
-
-
-
-
+  
+--------------------------------------------------------------------------------------------------------------------------  
+  
 # Meeting #1 Details
 Date: Monday 9 March
 Loaction: 405-662A  
