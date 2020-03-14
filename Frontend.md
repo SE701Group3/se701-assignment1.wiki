@@ -35,7 +35,7 @@ Please have the following software installed on your computer before following a
 
 Most code you write should have corresponding unit tests. If you have a file like `MyComponent.jsx`, you should consider adding a `MyComponent.test.jsx` or `MyComponent.test.js` test script.
 
-Adding a file that ends with `.test.js` or `.test.jsx` should get picked up by the `npm test` command automatically, and will be run with the [Jest](https://jestjs.io/docs/en/getting-started) testing framework and the [jest-dom](https://testing-library.com/docs/ecosystem-jest-dom) extension. Moreover, the code in [`setupTests.js`](https://github.com/se701-group6/se701-assignment1/blob/master/frontend/src/setupTests.js) will be included.
+Adding a file that ends with `.test.js` or `.test.jsx` should get picked up by the `npm test` command automatically, and will be run with the [Jest](https://jestjs.io/docs/en/getting-started) testing framework and the [jest-dom](https://testing-library.com/docs/ecosystem-jest-dom) extension. Moreover, the code in [`setupTests.js`](https://github.com/se701-group6/se701-assignment1/blob/master/frontend/src/setupTests.js) will be automatically run before your test scripts.
 
 # Troubleshooting
 
