@@ -22,6 +22,21 @@ Please have the following software installed on your computer before following a
 
 # Tests
 
+## Running tests
+
+1. Run `npm test`.
+
+   This will start a program that will watch over for any changes in your code, and re-run tests that are impacted.
+
+2. Press <kbd>a</kbd> if you want it to re-run all tests.
+3. Press <kbd>q</kbd> to quit.
+
+## Writing tests
+
+Most code you write should have corresponding unit tests. If you have a file like `MyComponent.jsx`, you should consider adding a `MyComponent.test.jsx` or `MyComponent.test.js` test script.
+
+Adding a file that ends with `.test.js` or `.test.jsx` should get picked up by the `npm test` command automatically, and will be run with the [Jest](https://jestjs.io/docs/en/getting-started) testing framework and the [jest-dom](https://testing-library.com/docs/ecosystem-jest-dom) extension. Moreover, the code in [`setupTests.js`](https://github.com/se701-group6/se701-assignment1/blob/master/frontend/src/setupTests.js) will be included.
+
 # Troubleshooting
 
 **I'm getting weird linting errors that doesn't make sense. The error ends with `import/no-named-as-default`.**  
