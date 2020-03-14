@@ -4,7 +4,7 @@
 * [Meeting Minutes](https://github.com/se701-group6/se701-assignment1/wiki/Meeting-Minutes)
 * Best Practices
 * [Tech](https://github.com/se701-group6/se701-assignment1/wiki/Tech)
-    * Frontend
+    * [Frontend](https://github.com/se701-group6/se701-assignment1/wiki/Frontend)
     * [Backend](https://github.com/se701-group6/se701-assignment1/wiki/Backend)
     * [API](https://github.com/se701-group6/se701-assignment1/wiki/API)
     * [DevOps](https://github.com/se701-group6/se701-assignment1/wiki/DevOps)
