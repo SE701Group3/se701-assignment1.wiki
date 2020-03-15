@@ -146,7 +146,7 @@ Response:<br>
 # /api/post/update/{id}<br>
 Method : POST<br>
 Purpose: Use this API to update an existing post, such as updating the upvotes parameter.<br>
-Not all fields will be editable(date_created,id) and will be simply for verifying the correct post has been selected.
+Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
 
 Send parameters:
 |Parameter Name|Format|Purpose|
