@@ -10,6 +10,7 @@ Return Parameters:
 |post.title|String|The post title|
 |post.body|String|The post body|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
+|post.upvotes|String|The number of upvotes this post has|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
@@ -24,6 +25,7 @@ Response:<br>
       "title": "...",
       "body": "...",
       "date_created": "2020-03-12T03:26:09.094Z"
+      "upvotes": "2"
     }
   ]
 }
@@ -76,6 +78,7 @@ Return parameters:
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
+|upvotes|String|The number of upvotes this post has|
 |comments|array of next|A list of comments with the following fields:|
 |comments.id|Integer|The comment ID|
 |comments.body|String|The body of the comment|
@@ -93,6 +96,7 @@ Response:<br>
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
+   "upvotes": 2
    "comments": [
     {
       "id": 1,
@@ -129,6 +133,46 @@ Body:<br>
   "parent_id": 11,
   "body": "Bye world!",
   "sender_created_at" : "2020-03-12T03:26:09.094Z"
+}
+```
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
+
+# /api/post/update/{id}<br>
+Method : POST<br>
+Purpose: Use this API to update an existing post, such as updating the upvotes parameter.<br>
+Not all fields will be editable(date_created,id) and will be simply for verifying the correct post has been selected.
+
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|id|Integer|The selected post's ID|
+|title|String|The title of the selected post|
+|body|String|The body of the selected post|
+|date_created|String of ISO time|The local time of the user when the post is created|
+|upvotes|String|The number of upvotes this post has|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+POST /api/post/create<br>
+
+Body:<br>
+```
+{
+   "id": 426,
+   "title": "...",
+   "body": "....",
+   "date_created": "2020-03-12T03:26:09.094Z",
+   "upvotes": 2
 }
 ```
 
