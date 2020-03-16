@@ -13,3 +13,4 @@ Please enter your details below following the example structure :)
 | Clayton Lan | @clyanide | Backend |
 | Timo van Veenendaal | @timovv | Frontend |
 |Allen Nian | @anian100 | Frontend |
+| Thomas Denham | @td6766 | Backend|
