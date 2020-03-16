@@ -1,3 +1,5 @@
+The backend runs on [NodeJS](https://nodejs.org/en/docs/guides/getting-started-guide/) server-side [JavaScript](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) using [Express](https://expressjs.com/en/guide/routing.html) as the web framework and using [Mongoose](https://mongoosejs.com/docs/) as the [MongoDB](https://www.mongodb.com/) ORM library for interfacing with the database. Check out those links if you want to learn more about them.
+
 #  Prerequisites
 Please have the following software installed on your computer before following any further steps
 
