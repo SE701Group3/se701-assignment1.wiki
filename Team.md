@@ -14,4 +14,4 @@ Please enter your details below following the example structure :)
 | Timo van Veenendaal | @timovv | Frontend |
 |Allen Nian | @anian100 | Frontend |
 | Thomas Denham | @td6766 | Backend|
-| Joshua Kim | @jkim682 | Frontend|
+| Joshua Kim | @KimGyosu | Frontend|
