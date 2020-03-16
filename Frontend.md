@@ -1,3 +1,5 @@
+The frontend is mainly written in [JavaScript](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) using [React](https://reactjs.org/docs/getting-started.html) as the UI framework and using [Material-UI](https://material-ui.com/) for its suite of useful components. Check out those links if you want to learn more about them.
+
 #  Prerequisites
 Please have the following software installed on your computer before following any further steps
 
