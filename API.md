@@ -11,8 +11,8 @@ Return Parameters:
 |post.body|String|The post body|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
 |post.upvotes_clap|Int|The number of clap upvotes this post has|
-|post.upvotes_sad|Int|The number of sad upvotes this post has|
 |post.upvotes_laugh|Int|The number of laugh upvotes this post has|
+|post.upvotes_sad|Int|The number of sad upvotes this post has|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
@@ -28,8 +28,8 @@ Response:<br>
       "body": "...",
       "date_created": "2020-03-12T03:26:09.094Z"
       "upvotes_clap": 2,
-      "upvotes_sad": 0,
-      "upvotes_laugh": 4
+      "upvotes_laugh": 4,
+      "upvotes_sad": 0
     }
   ]
 }
@@ -50,6 +50,7 @@ Send parameters:
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|id|Int|ID of the created post|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
@@ -67,7 +68,8 @@ Body:<br>
 Response:<br>
 ```
 {
-  "message": "..."
+  "id": 1,
+  "message": "ok"
 }
 ```
 
@@ -82,8 +84,8 @@ Return parameters:
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
-|upvotes_laugh|Int|The number of laugh upvotes this post has|
 |upvotes_clap|Int|The number of clap upvotes this post has|
+|upvotes_laugh|Int|The number of laugh upvotes this post has|
 |upvotes_sad|Int|The number of sad upvotes this post has|
 |comments|array of next|A list of comments with the following fields:|
 |comments.id|Integer|The comment ID|
@@ -102,8 +104,8 @@ Response:<br>
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
-   "upvotes_laugh": 10,
    "upvotes_clap": 2,
+   "upvotes_laugh": 10,
    "upvotes_sad": 0,
    "comments": [
     {
@@ -115,6 +117,52 @@ Response:<br>
   ]
 }
 ```
+
+# /api/post/{id}<br>
+Method : PUT<br>
+Purpose: Use this API to update an existing post, such as updating the upvotes parameter.<br>
+Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
+
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|id|Integer|The selected post's ID|
+|title|String|The title of the selected post|
+|body|String|The body of the selected post|
+|date_created|String of ISO time|The local time of the user when the post is created|
+|upvotes_clap|Int|The number of clap upvotes this post has|
+|upvotes_laugh|Int|The number of laugh upvotes this post has|
+|upvotes_sad|Int|The number of sad upvotes this post has|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+PUT /api/post/{id}<br>
+
+Body:<br>
+```
+{
+   "id": 426,
+   "title": "...",
+   "body": "....",
+   "date_created": "2020-03-12T03:26:09.094Z",
+   "upvote_clap": 2,
+   "upvote_laugh": 4,
+   "upvote_sad": 0
+}
+```
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
+
+
 
 # /api/post/{id}/comment<br>
 Method : POST<br>
@@ -141,50 +189,6 @@ Body:<br>
   "parent_id": 11,
   "body": "Bye world!",
   "sender_created_at" : "2020-03-12T03:26:09.094Z"
-}
-```
-
-Response:<br>
-```
-{
-  "message": "..."
-}
-```
-
-# /api/post/{id}<br>
-Method : PUT<br>
-Purpose: Use this API to update an existing post, such as updating the upvotes parameter.<br>
-Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
-
-Send parameters:
-|Parameter Name|Format|Purpose|
-|---|---|---|
-|id|Integer|The selected post's ID|
-|title|String|The title of the selected post|
-|body|String|The body of the selected post|
-|date_created|String of ISO time|The local time of the user when the post is created|
-|upvotes_clap|Int|The number of clap upvotes this post has|
-|upvotes_laugh|Int|The number of laugh upvotes this post has|
-|upvotes_sad|Int|The number of sad upvotes this post has|
-
-Return parameters:
-|Parameter Name|Format|Purpose|
-|---|---|---|
-|message (optional)|String|Contains error message (if applicable)|
-
-_Example:_<br>
-POST /api/post/create<br>
-
-Body:<br>
-```
-{
-   "id": 426,
-   "title": "...",
-   "body": "....",
-   "date_created": "2020-03-12T03:26:09.094Z",
-   "upvote_clap": 2,
-   "upvote_laugh": 4,
-   "upvote_sad": 0
 }
 ```
 
