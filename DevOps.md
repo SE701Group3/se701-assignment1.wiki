@@ -8,3 +8,5 @@ Pull request created -> Run build -> Run unit tests -> Only allow merge to maste
 # Continuous Deployment
 ## Workflow
 Pull request merged -> Deploy build
+
+[Link to application](https://se701group6-assignment1.herokuapp.com/)
