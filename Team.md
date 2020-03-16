@@ -17,3 +17,5 @@ Please enter your details below following the example structure :)
 | Joshua Kim | @KimGyosu | Frontend|
 | Rodger Chen | @rodgergit | Backend|
 | Angela Huang | @xoneon | Frontend |
+| Samantha Woon | @wooneh | DevOps |
+| Tia Saunders | @tia365 | DevOps |
