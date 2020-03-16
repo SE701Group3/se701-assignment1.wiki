@@ -15,3 +15,4 @@ Please enter your details below following the example structure :)
 |Allen Nian | @anian100 | Frontend |
 | Thomas Denham | @td6766 | Backend|
 | Joshua Kim | @KimGyosu | Frontend|
+| Rodger Chen | @rodgergit | Backend|
