@@ -3,4 +3,5 @@ There is a large team involved in the Threader project. Below is a list of the c
 Please enter your details below following the example structure :)
 
 FirstName LastName (@githubusername): General Contribution     
-Parie Malhotra (@ParieMalhotra): DocumentationGavin Cao (@gcao417): Frontend 
+Parie Malhotra (@ParieMalhotra): Documentation
+Gavin Cao (@gcao417): Frontend 
