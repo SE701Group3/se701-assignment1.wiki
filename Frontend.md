@@ -43,3 +43,7 @@ Adding a file that ends with `.test.js` or `.test.jsx` should get picked up by t
 
 **I'm getting weird linting errors that doesn't make sense. The error ends with `import/no-named-as-default`.**  
 There seems to be a weird problem where the linter still sees an older version of your code. When that happens, running `npm ci` to reinstall the tools and clear their cache seems to fix the problem.
+
+# Assets
+Reaction button assets are from `FlatIcon` https://www.flaticon.com/
+Otherwise, logo and colour palette is original work.
