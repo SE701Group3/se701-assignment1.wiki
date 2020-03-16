@@ -21,4 +21,4 @@ Please enter your details below following the example structure :)
 | Tia Saunders | @tia365 | DevOps |
 | James Zhang | @JamesUOA | Frontend |
 | Joseph Chua | @TheLastPiixel | Frontend |
-| Andrei Popovici | @mpop | Frontend |
+| Andrei Popovici | @mpop344 | Frontend |
