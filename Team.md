@@ -12,3 +12,4 @@ Please enter your details below following the example structure :)
 | Grun Wua Wong | @GrunWong | Backend |
 | Clayton Lan | @clyanide | Backend |
 | Timo van Veenendaal | @timovv | Frontend |
+|Allen Nian | @anian100 | Frontend |
