@@ -152,7 +152,36 @@ Response:<br>
 }
 ```
 
+# /api/post/{id}<br>
+Method : DELETE<br>
+Purpose: Use this API to delete an existing post.<br>
 
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|id|Integer|The selected post's ID|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+DELETE /api/post/{id}<br>
+
+Body:<br>
+```
+{
+   "id": 426
+}
+```
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
 
 # /api/post/{id}/comment<br>
 Method : POST<br>
