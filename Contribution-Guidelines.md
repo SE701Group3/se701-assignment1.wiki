@@ -32,8 +32,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 ## Coding Style
 Please use a consistent coding style.
 
-* 2 spaces for indentation rather than tabs
-* You can try running `npm run lint` for style unification
+* 4 spaces for indentation rather than tabs
 
 ## License
 By contributing, you agree that your contributions will be licensed under its MIT License.
