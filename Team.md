@@ -8,5 +8,5 @@ Gavin Cao (@gcao417): Frontend
 Ernest Wong (@ErnWong): Frontend  
 Frank Wang Ma (@FrankWangma): Frontend  
 Joshua Fu (@joshiefu): Documentation  
-Tyger Kong (@WaiHaiDere): Frontend    
-Kazuki Saegusa (@kaplunket): Backend
+Tyger Kong (@WaiHaiDere): Frontend
+Grun Wua Wong (@GrunWong): Backend
