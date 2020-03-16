@@ -19,4 +19,6 @@ Please enter your details below following the example structure :)
 | Angela Huang | @xoneon | Frontend |
 | Samantha Woon | @wooneh | DevOps |
 | Tia Saunders | @tia365 | DevOps |
-| James Zhang | @JamesUOA | Frontend|
+| James Zhang | @JamesUOA | Frontend |
+| Joseph Chua | @TheLastPiixel | Frontend |
+| Andrei Popovici | @mpop | Frontend |
