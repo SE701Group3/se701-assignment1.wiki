@@ -1,0 +1,6 @@
+There is a large team involved in the Threader project. Below is a list of the contributors and their contributions.
+
+Please enter your details below following the example structure :)
+
+FirstName LastName (@githubusername): General Contribution     
+Parie Malhotra (@ParieMalhotra): Documentation
