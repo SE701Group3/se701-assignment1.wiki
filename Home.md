@@ -1,1 +1,1 @@
-Welcome to the se701-assignment1 wiki!
+Welcome to Team 6's repository. This repo contains all code and relevant documentation for our Threader project. Threader is a web app which enables users to write posts and comments anonymously. Our discussion-based platform encourages meaningful conversation about today's important issues. As students at The University of Auckland, all of the code and documentation for this project is associated with the SOFTENG 701 course.
