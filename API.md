@@ -10,7 +10,9 @@ Return Parameters:
 |post.title|String|The post title|
 |post.body|String|The post body|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
-|post.upvotes|String|The number of upvotes this post has|
+|post.upvotes_clap|Int|The number of clap upvotes this post has|
+|post.upvotes_sad|Int|The number of sad upvotes this post has|
+|post.upvotes_laugh|Int|The number of laugh upvotes this post has|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
@@ -25,7 +27,9 @@ Response:<br>
       "title": "...",
       "body": "...",
       "date_created": "2020-03-12T03:26:09.094Z"
-      "upvotes": "2"
+      "upvotes_clap": 2,
+      "upvotes_sad": 0,
+      "upvotes_laugh": 4
     }
   ]
 }
@@ -78,7 +82,9 @@ Return parameters:
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
-|upvotes|String|The number of upvotes this post has|
+|upvotes_laugh|Int|The number of laugh upvotes this post has|
+|upvotes_clap|Int|The number of clap upvotes this post has|
+|upvotes_sad|Int|The number of sad upvotes this post has|
 |comments|array of next|A list of comments with the following fields:|
 |comments.id|Integer|The comment ID|
 |comments.body|String|The body of the comment|
@@ -96,7 +102,9 @@ Response:<br>
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
-   "upvotes": 2
+   "upvotes_laugh": 10,
+   "upvotes_clap": 2,
+   "upvotes_sad": 0,
    "comments": [
     {
       "id": 1,
@@ -143,8 +151,8 @@ Response:<br>
 }
 ```
 
-# /api/post/update/{id}<br>
-Method : POST<br>
+# /api/post/{id}<br>
+Method : PUT<br>
 Purpose: Use this API to update an existing post, such as updating the upvotes parameter.<br>
 Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
 
@@ -155,7 +163,9 @@ Send parameters:
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
-|upvotes|String|The number of upvotes this post has|
+|upvotes_clap|Int|The number of clap upvotes this post has|
+|upvotes_laugh|Int|The number of laugh upvotes this post has|
+|upvotes_sad|Int|The number of sad upvotes this post has|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -172,7 +182,9 @@ Body:<br>
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
-   "upvotes": 2
+   "upvote_clap": 2,
+   "upvote_laugh": 4,
+   "upvote_sad": 0
 }
 ```
 
