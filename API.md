@@ -45,7 +45,6 @@ Send parameters:
 |---|---|---|
 |title|String|The title of the post|
 |body|String|The body of the post.|
-|sender_created_at|String of ISO time|The local time of the user when this post was created|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -60,8 +59,7 @@ Body:<br>
 ```
 {
   "title": "First post",
-  "body": "Hello world!",
-  "sender_created_at" : "2020-03-12T03:26:09.094Z"
+  "body": "Hello world!"
 }
 ```
 
@@ -129,7 +127,6 @@ Send parameters:
 |id|Integer|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
-|date_created|String of ISO time|The local time of the user when the post is created|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -144,8 +141,7 @@ Body:<br>
 {
    "id": 426,
    "title": "...",
-   "body": "....",
-   "date_created": "2020-03-12T03:26:09.094Z",
+   "body": "...."
 }
 ```
 
@@ -167,7 +163,6 @@ Send parameters:
 |---|---|---|
 |parent_id (optional)|Integer|The ID of the parent comment (if applicable)|
 |body|String|The body of the comment.|
-|sender_created_at|String of ISO time|The local time of the user when this comment was created|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -181,8 +176,7 @@ Body:<br>
 ```
 {
   "parent_id": 11,
-  "body": "Bye world!",
-  "sender_created_at" : "2020-03-12T03:26:09.094Z"
+  "body": "Bye world!"
 }
 ```
 
@@ -201,7 +195,6 @@ Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |id|Integer|The selected post's ID|
-|date_created|String of ISO time|The local time of the user when the post is created|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
 |upvote|Bool|Whether this is an upvote or a downvote. True-upvote,False-downvote|
 
@@ -218,7 +211,6 @@ Body:<br>
 ```
 {
    "id": 426,
-   "date_created": "2020-03-12T03:26:09.094Z",
    "upvote_type": "clap",
    "upvote": True
 }
