@@ -16,3 +16,4 @@ Please enter your details below following the example structure :)
 | Thomas Denham | @td6766 | Backend|
 | Joshua Kim | @KimGyosu | Frontend|
 | Rodger Chen | @rodgergit | Backend|
+| Angela Huang | @xoneon | Frontend |
