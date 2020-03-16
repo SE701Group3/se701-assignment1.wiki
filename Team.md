@@ -11,3 +11,4 @@ Please enter your details below following the example structure :)
 | Tyger Kong | @WaiHaiDere | Frontend |
 | Grun Wua Wong | @GrunWong | Backend |
 | Clayton Lan | @clyanide | Backend |
+| Timo van Veenendaal | @timovv | Frontend |
