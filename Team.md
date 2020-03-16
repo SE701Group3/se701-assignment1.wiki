@@ -4,4 +4,5 @@ Please enter your details below following the example structure :)
 
 FirstName LastName (@githubusername): General Contribution     
 Parie Malhotra (@ParieMalhotra): Documentation
+
 Gavin Cao (@gcao417): Frontend 
