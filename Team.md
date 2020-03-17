@@ -24,3 +24,4 @@ Please enter your details below following the example structure :)
 | Andrei Popovici | @mpop344 | Frontend |
 | Kazuki Saegusa | @kaplunket | Backend |
 | William Li | @TwelveHertz | Frontend |
+| Andrew Hu | @andrewh318 | Backend |
