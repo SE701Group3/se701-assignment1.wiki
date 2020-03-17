@@ -22,3 +22,4 @@ Please enter your details below following the example structure :)
 | James Zhang | @JamesUOA | Frontend |
 | Joseph Chua | @TheLastPiixel | Frontend |
 | Andrei Popovici | @mpop344 | Frontend |
+| Kazuki Saegusa | @kaplunket | Backend |
