@@ -5,14 +5,14 @@ Purpose: Use this API to load all posts stored on the server.<br>
 Return Parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|posts|(array of next)|A list of posts with the following fields:|
-|post.id|Integer|The post id|
+|post|(array of next)|A list of posts with the following fields:|
+|post._id|Integer|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
-|post.date_created|String of ISO time|The local time of the user when this post was created|
 |post.upvotes_clap|Int|The number of clap upvotes this post has|
 |post.upvotes_laugh|Int|The number of laugh upvotes this post has|
 |post.upvotes_sad|Int|The number of sad upvotes this post has|
+|post.date_created|String of ISO time|The local time of the user when this post was created|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
@@ -21,22 +21,22 @@ GET /api/post
 Response:<br>
 ```
 {
-   "posts": [
+   "post": [
     {
-      "id": 426,
+      "_id": 426,
       "title": "...",
       "body": "...",
-      "date_created": "2020-03-12T03:26:09.094Z"
       "upvotes_clap": 2,
       "upvotes_laugh": 4,
-      "upvotes_sad": 0
+      "upvotes_sad": 0,
+      "date_created": "2020-03-12T03:26:09.094Z"
     }
   ]
 }
 ```
 
 
-# /api/post/create<br>
+# /api/post<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new post to the server.<br>
 
@@ -49,11 +49,18 @@ Send parameters:
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|id|Int|ID of the created post|
+|post|(array of next)|A list of posts with the following fields:|
+|post._id|Integer|The post id|
+|post.title|String|The post title|
+|post.body|String|The post body|
+|post.upvotes_clap|Int|The number of clap upvotes this post has|
+|post.upvotes_laugh|Int|The number of laugh upvotes this post has|
+|post.upvotes_sad|Int|The number of sad upvotes this post has|
+|post.date_created|String of ISO time|The local time of the user when this post was created|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/post/create<br>
+POST /api/post<br>
 
 Body:<br>
 ```
@@ -66,8 +73,17 @@ Body:<br>
 Response:<br>
 ```
 {
-  "id": 1,
-  "message": "ok"
+  "post": [
+    {
+      "_id": 426,
+      "title": "...",
+      "body": "...",
+      "upvotes_clap": 2,
+      "upvotes_laugh": 4,
+      "upvotes_sad": 0,
+      "date_created": "2020-03-12T03:26:09.094Z"
+    }
+  ]
 }
 ```
 
@@ -78,7 +94,7 @@ Purpose: Use this API to fetch a single post in detail, including it's comments.
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|id|Integer|The selected post's ID|
+|_id|Integer|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
@@ -86,7 +102,7 @@ Return parameters:
 |upvotes_laugh|Int|The number of laugh upvotes this post has|
 |upvotes_sad|Int|The number of sad upvotes this post has|
 |comments|array of next|A list of comments with the following fields:|
-|comments.id|Integer|The comment ID|
+|comments._id|Integer|The comment ID|
 |comments.body|String|The body of the comment|
 |comments.date_created|String of ISO time|The local time of the user when the comment is created|
 |comment.children|Array of comment objects|A list of comment objects in response to a comment|
@@ -98,7 +114,7 @@ GET /api/post/{id}<br>
 Response:<br>
 ```
 {
-   "id": 426,
+   "_id": 426,
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
@@ -107,7 +123,7 @@ Response:<br>
    "upvotes_sad": 0,
    "comments": [
     {
-      "id": 1,
+      "_id": 1,
       "body": "....",
       "date_created": "2020-03-12T07:54:15.094Z",
       "children": [array of comment objects]
@@ -124,7 +140,7 @@ Not all fields will be editable(date_created,id) and will be simply be used for 
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|id|Integer|The selected post's ID|
+|_id|Integer|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 
@@ -139,7 +155,7 @@ PUT /api/post/{id}<br>
 Body:<br>
 ```
 {
-   "id": 426,
+   "_id": 426,
    "title": "...",
    "body": "...."
 }
@@ -156,11 +172,6 @@ Response:<br>
 Method : DELETE<br>
 Purpose: Use this API to delete an existing post.<br>
 
-Send parameters:
-|Parameter Name|Format|Purpose|
-|---|---|---|
-|id|Integer|The selected post's ID|
-
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
@@ -168,13 +179,6 @@ Return parameters:
 
 _Example:_<br>
 DELETE /api/post/{id}<br>
-
-Body:<br>
-```
-{
-   "id": 426
-}
-```
 
 Response:<br>
 ```
