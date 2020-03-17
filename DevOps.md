@@ -20,4 +20,7 @@ Pull request merged -> Deploy build
 [Link to application](https://se701group6-assignment1.herokuapp.com/)
 
 ### MongoDB Atlas
+Free tier in region `ap-southeast-2`. The DB is currently configured to accept connections from all IP addresses.
+
 ### GitHub Actions
+An Action is triggered on push to master, which then deploys to Heroku. This requires an `API_KEY` which is located under Secrets under the repo settings.
