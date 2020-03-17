@@ -19,7 +19,7 @@ Pull request merged -> Deploy build
 ### Heroku
 The build pack used for the front-end is [create-react-app](https://elements.heroku.com/buildpacks/mars/create-react-app-buildpack). This creates a production build that serves static pages.
 
-In order to make API calls, all requests to `/api/` are proxied to the back-end server which handles API requests. 
+In order to make API calls, all requests to `/api/` are proxied to the back-end server which handles API requests. The back-end server is located [here](https://se701group6-assignment1-server.herokuapp.com/). 
 
 [Link to application](https://se701group6-assignment1.herokuapp.com/)
 
