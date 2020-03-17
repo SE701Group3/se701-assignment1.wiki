@@ -17,6 +17,10 @@ Pull request merged -> Deploy build
 
 ## Documentation
 ### Heroku
+The build pack used for the front-end is [create-react-app](https://elements.heroku.com/buildpacks/mars/create-react-app-buildpack). This creates a production build that serves static pages.
+
+In order to make API calls, all requests to `/api/` are proxied to the back-end server which handles API requests. 
+
 [Link to application](https://se701group6-assignment1.herokuapp.com/)
 
 ### MongoDB Atlas
