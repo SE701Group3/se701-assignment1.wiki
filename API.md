@@ -6,12 +6,12 @@ Return Parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |post|(array of next)|A list of posts with the following fields:|
-|post._id|Integer|The post id|
+|post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
-|post.upvotes_clap|Int|The number of clap upvotes this post has|
-|post.upvotes_laugh|Int|The number of laugh upvotes this post has|
-|post.upvotes_sad|Int|The number of sad upvotes this post has|
+|post.upvotes_clap|Number|The number of clap upvotes this post has|
+|post.upvotes_laugh|Number|The number of laugh upvotes this post has|
+|post.upvotes_sad|Number|The number of sad upvotes this post has|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
 |message (optional)|String|Contains error message (if applicable)|
 
@@ -23,7 +23,7 @@ Response:<br>
 {
    "post": [
     {
-      "_id": 426,
+      "_id": "426",
       "title": "...",
       "body": "...",
       "upvotes_clap": 2,
@@ -50,12 +50,12 @@ Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |post|(array of next)|A list of posts with the following fields:|
-|post._id|Integer|The post id|
+|post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
-|post.upvotes_clap|Int|The number of clap upvotes this post has|
-|post.upvotes_laugh|Int|The number of laugh upvotes this post has|
-|post.upvotes_sad|Int|The number of sad upvotes this post has|
+|post.upvotes_clap|Number|The number of clap upvotes this post has|
+|post.upvotes_laugh|Number|The number of laugh upvotes this post has|
+|post.upvotes_sad|Number|The number of sad upvotes this post has|
 |post.date_created|String of ISO time|The local time of the user when this post was created|
 |message (optional)|String|Contains error message (if applicable)|
 
@@ -75,7 +75,7 @@ Response:<br>
 {
   "post": [
     {
-      "_id": 426,
+      "_id": "426",
       "title": "...",
       "body": "...",
       "upvotes_clap": 2,
@@ -94,15 +94,15 @@ Purpose: Use this API to fetch a single post in detail, including it's comments.
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|_id|Integer|The selected post's ID|
+|_id|String|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
-|upvotes_clap|Int|The number of clap upvotes this post has|
-|upvotes_laugh|Int|The number of laugh upvotes this post has|
-|upvotes_sad|Int|The number of sad upvotes this post has|
+|upvotes_clap|Number|The number of clap upvotes this post has|
+|upvotes_laugh|Number|The number of laugh upvotes this post has|
+|upvotes_sad|Number|The number of sad upvotes this post has|
 |comments|array of next|A list of comments with the following fields:|
-|comments._id|Integer|The comment ID|
+|comments._id|String|The comment ID|
 |comments.body|String|The body of the comment|
 |comments.date_created|String of ISO time|The local time of the user when the comment is created|
 |comment.children|Array of comment objects|A list of comment objects in response to a comment|
@@ -114,7 +114,7 @@ GET /api/post/{id}<br>
 Response:<br>
 ```
 {
-   "_id": 426,
+   "_id": "426",
    "title": "...",
    "body": "....",
    "date_created": "2020-03-12T03:26:09.094Z",
@@ -123,7 +123,7 @@ Response:<br>
    "upvotes_sad": 0,
    "comments": [
     {
-      "_id": 1,
+      "_id": "1",
       "body": "....",
       "date_created": "2020-03-12T07:54:15.094Z",
       "children": [array of comment objects]
@@ -140,7 +140,6 @@ Not all fields will be editable(date_created,id) and will be simply be used for 
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|_id|Integer|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 
@@ -155,7 +154,6 @@ PUT /api/post/{id}<br>
 Body:<br>
 ```
 {
-   "_id": 426,
    "title": "...",
    "body": "...."
 }
@@ -194,7 +192,7 @@ Purpose: Use this API to transmit a new comment to the server.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|parent_id (optional)|Integer|The ID of the parent comment (if applicable)|
+|children_id (optional)|String|The ID of the parent comment (if applicable)|
 |body|String|The body of the comment.|
 
 Return parameters:
@@ -208,7 +206,7 @@ POST /api/post/{id}/comment<br>
 Body:<br>
 ```
 {
-  "parent_id": 11,
+  "children_id": "11",
   "body": "Bye world!"
 }
 ```
@@ -227,7 +225,7 @@ Purpose: Use this API to upvote an existing post.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|id|Integer|The selected post's ID|
+|_id|String|The selected post's ID|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
 |upvote|Bool|Whether this is an upvote or a downvote. True-upvote,False-downvote|
 
@@ -243,7 +241,7 @@ PUT /api/post/{id}/upvote<br>
 Body:<br>
 ```
 {
-   "id": 426,
+   "_id": "426",
    "upvote_type": "clap",
    "upvote": True
 }
