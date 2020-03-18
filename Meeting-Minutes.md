@@ -1,7 +1,37 @@
+# Meeting #3 Details
+Date: Tuesday 17 March  
+Location: 303-155    
+Time Started: 12:06pm  
+Time Ended: 12:23pm  
+Members Absent: Thomas and Andrei  
+
+## Minutes
+Status update:
+ - Grun Wua is almost ready to push delete method  
+ - Kazuki has update post ready  
+ - PRs for those coming soon - issues to be created  
+ - Post detail page is close to finishing (may or may not be finished for demo)   
+ - Joseph needs to do the styling model  
+ - CI/CD deployed. There is a page on the wiki called DevOps  
+ - Need to create an issue for connecting backend and deployment/Issue may have been approved  
+ - NPM proxy issue needs one more approval  
+ - We need to come up with a list of tasks needing to be done for demo and discuss what we will do in the demo    
+ - No code on master for backend yet - hopefully by end of day today  
+ - Cant test calls are being made since backend code isnt up   
+ - Create issue to update endpoints - keep /api  
+ - Documentation is basically done. Everyone to review and edit on Thursday  
+ - Only 2 or 3 people max for demo - should discuss this tomorrow (Timo and Josh K)    
+
+To Do:   
+ - Backend get everything done by this arvo so frontend can hook it up  
+ - Post detail page needs to be done. If help required then ask.  
+
+--------------------------------------------------------------------------------------------------------------------------
+
 # Meeting #2 Details
 Date: Wednesday 11 March   
 Location: 405-662A  
-Time Started:12:11pm  
+Time Started: 12:11pm  
 Time Ended: 1:06pm  
 Members Absent: Joseph, Rodger, Angela, Tyger, Andrew, James  
 
