@@ -34,7 +34,11 @@ Response:<br>
   ]
 }
 ```
+Status codes:<br>
 
+`200 OK`: Occurs when all posts have been found and returned in the response<br>
+
+`500 Internal Server Error`: Occurs when the request was unsuccessful<br>
 
 # /api/post<br>
 Method : POST<br>
@@ -86,6 +90,11 @@ Response:<br>
   ]
 }
 ```
+Status codes:<br>
+
+`201 Created`: Occurs when the new post is successfully created and saved to MongoDB<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
 
 # /api/post/{id}<br>
 Method : GET<br>
@@ -131,6 +140,11 @@ Response:<br>
   ]
 }
 ```
+Status codes:<br>
+
+`200 OK`: Occurs when specific post has been found and returned in the response<br>
+
+`404 Not Found`: Occurs when requested post doesn't exist<br>
 
 # /api/post/{id}<br>
 Method : PUT<br>
@@ -165,6 +179,11 @@ Response:<br>
   "message": "..."
 }
 ```
+Status codes:<br>
+
+`200 OK`: Occurs when specific post has been updated<br>
+
+`404 Not Found`: Occurs when requested post doesn't exist<br>
 
 # /api/post/{id}<br>
 Method : DELETE<br>
@@ -184,6 +203,11 @@ Response:<br>
   "message": "..."
 }
 ```
+Status codes:<br>
+
+`200 OK`: Occurs when specific post has been deleted<br>
+
+`404 Not Found`: Occurs when requested post doesn't exist<br>
 
 # /api/post/{id}/comment<br>
 Method : POST<br>
@@ -217,10 +241,15 @@ Response:<br>
   "message": "..."
 }
 ```
+Status codes:<br>
+
+`201 Created`: Occurs when the new comment is successfully created and saved to MongoDB<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
 # /api/post/{id}/upvote<br>
 Method : PUT<br>
 Purpose: Use this API to upvote an existing post.<br>
-
 
 Send parameters:
 |Parameter Name|Format|Purpose|
@@ -228,7 +257,6 @@ Send parameters:
 |_id|String|The selected post's ID|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
 |upvote|Bool|Whether this is an upvote or a downvote. True-upvote,False-downvote|
-
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -253,3 +281,8 @@ Response:<br>
   "message": "..."
 }
 ```
+Status codes:<br>
+
+`200 OK`: Occurs when specific post has been updated<br>
+
+`400 Bad Request`: Occurs when requested upvote type is invalid<br>
