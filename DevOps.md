@@ -5,9 +5,16 @@
 
 
 # Continuous Integration
+The Continuous Integration Pipeline ensures that any changes to code is tested before it is merged with the shared repository. 
+
 ## Workflow
 Pull request created -> Run build -> Run unit tests -> Only allow merge to master if tests pass
 
+## Documentation
+### GitHub Actions
+Two CI workflow files are configured to run on pull requests to master. The ci_server.yml file runs on pull requests that contain changes within the server directory, excluding changes to only the README file. Similarly, the ci_frontend.yml file runs on pull requests that contain changes within the frontend directory, and also excludes changes to only the README file.
+
+When a workflow run is successfully completed, the pull request is ready to be reviewed by a team member and then merged. If the pull request fails, the workflow run can be reviewed to see which changes have caused the error.  
 
 # Continuous Deployment
 Continuous deployment allows new features to be automatically deployed to a production environment once a pull request is merged.
