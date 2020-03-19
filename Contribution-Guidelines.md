@@ -36,7 +36,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 ## Coding Style
 Please use a consistent coding style.
 
-* 2 spaces for indentation rather than tabs
+* For this project, we are following the [airbnb Javascript Style Guide](https://github.com/airbnb/javascript) for our coding style
 
 To ensure that a coding standard is followed, a linter has been set up to check for coding style issues. This is used so that coding style is consistent across all parts of the project. 
 The project is set up to **NOT** compile or build if the code does not adhere to the style standard that has been set by the linter.
