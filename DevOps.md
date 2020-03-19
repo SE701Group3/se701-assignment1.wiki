@@ -34,4 +34,4 @@ In order to make API calls, all requests to `/api/` are proxied to the back-end 
 Free tier in region `ap-southeast-2`. The DB is currently configured to accept connections from all IP addresses.
 
 ### GitHub Actions
-An Action is triggered on push to master, which then deploys to Heroku. This requires an `API_KEY` which is located in Secrets under the repo settings.
+`cd_server.yml` and `cd_frontend.yml` are triggered when changes are made to `server` and `frontend` respectively on master. The source files are then built, which then gets deployed on Heroku. An `API_KEY` is located in Secrets under the repo settings.
