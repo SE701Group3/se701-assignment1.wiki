@@ -36,7 +36,15 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 ## Coding Style
 Please use a consistent coding style.
 
-* 4 spaces for indentation rather than tabs
+* 2 spaces for indentation rather than tabs
+
+To ensure that a coding standard is followed, a linter has been set up to check for coding style issues. This is used so that coding style is consistent across all parts of the project. 
+The project is set up to **NOT** compile or build if the code does not adhere to the style standard that has been set by the linter.
+* You can run `npm run lint` to run the linter and show you any formatting error and quality issues in the code
+* `npm start` and `npm run build` will also check for the same thing, but will also attempt to build the project
+* Finally, you can run `npm run lint-fix` to automatically fix any of the errors that the linter picks up*.
+
+***Note**: Some errors detected by the linter may not be automatically fixed and may require the developer to fix it manually 
 
 ## License
 By contributing, you agree that your contributions will be licensed under its MIT License.
