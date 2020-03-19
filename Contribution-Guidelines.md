@@ -14,7 +14,7 @@ Your contributions are welcome!
 
 ## Merging Process
 Once a pull request is issued, the code needs to pass the automatic tests and build setup with the CI/CD Pipeline. 
-pull requests must be reviewed and approved by at least one other users before it can be merged. Any feedback or suggestions should be considered and/or added to the code, if they are relevant and appropriate. 
+pull requests must be reviewed and approved by at least one other users before it can be merged. Any feedback or suggestions should be considered and/or added to the code, if they are relevant and appropriate. Once any requested changes are addressed and approved, the _**reviewer**_ should be the one to merge the code into the master branch.
 
 ## Any contributions you make will be under the MIT Software License
 When you submit code changes, your contributions are to be under the same [MIT License](http://choosealicense.com/licenses/mit/) that covers the project. Please contact the course coordinator if you have any concerns.
