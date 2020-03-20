@@ -1,6 +1,6 @@
 The Threader team created some High-Fidelity UI Mock-ups to ensure that the frontend pages have a unified look to them. These mock-ups were used by the frontend team as a guide for the look and feel of each web page. 
 
-**NOTE: **These mock-ups are to be used as a suggestion/guideline only. This means that the look and feel of the website can and should be changed in future work to improve the usability of it.
+**NOTE:** These mock-ups are to be used as a suggestion/guideline only. This means that the look and feel of the website can and should be changed in future work to improve the usability of it.
 
 ## Front Page
 
