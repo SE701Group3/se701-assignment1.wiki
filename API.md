@@ -183,6 +183,8 @@ Status codes:<br>
 
 `200 OK`: Occurs when specific post has been updated<br>
 
+`400 Bad Request`: Occurs when request is missing information<br>
+
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
 # /api/posts/{id}<br>
@@ -261,6 +263,18 @@ Send parameters:
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|_id|String|The selected post's ID|
+|title|String|The title of the selected post|
+|body|String|The body of the selected post|
+|date_created|String of ISO time|The local time of the user when the post is created|
+|upvotes_clap|Number|The number of clap upvotes this post has|
+|upvotes_laugh|Number|The number of laugh upvotes this post has|
+|upvotes_sad|Number|The number of sad upvotes this post has|
+|comments|array of next|A list of comments with the following fields:|
+|comments._id|String|The comment ID|
+|comments.body|String|The body of the comment|
+|comments.date_created|String of ISO time|The local time of the user when the comment is created|
+|comment.children|Array of comment objects|A list of comment objects in response to a comment|
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
@@ -278,7 +292,21 @@ Body:<br>
 Response:<br>
 ```
 {
-  "message": "..."
+   "_id": "426",
+   "title": "...",
+   "body": "....",
+   "date_created": "2020-03-12T03:26:09.094Z",
+   "upvotes_clap": 2,
+   "upvotes_laugh": 10,
+   "upvotes_sad": 0,
+   "comments": [
+    {
+      "_id": "1",
+      "body": "....",
+      "date_created": "2020-03-12T07:54:15.094Z",
+      "children": [array of comment objects]
+    }
+  ]
 }
 ```
 Status codes:<br>
