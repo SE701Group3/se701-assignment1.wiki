@@ -9,14 +9,13 @@ Github Issues are an easy way to keep track of the tasks that need to be done in
 ## Issue Labels  
   - Approved: An issue with this label means it has been checked for validity and it is not found to be a duplicate issue.
   - Backend: An issue with this label means it relates to backend (could be a feature implementation or bug fix). The 
-    backend team is in charge of handling JSON packages including requests and responses. Click [here] to know more. 
-    (https://github.com/se701-group6/se701-assignment1/wiki/Backend)
+    backend team is in charge of handling JSON packages including requests and responses. Click [here](https://github.com/se701-group6/se701-assignment1/wiki/Backend) to know more. 
   - Blocked: An issue with this label means that it cannot be worked on until a linked issue is resolved first.
   - Bug: An issue with this label means that a fault has been found which needs correcting. As a result, a feature is not 
     currently working in the desired manner.
   - Devops: An issue with this label means it relates to devops (could be a feature implementation or bug fix). The devops 
-    team is in charge of continuous integration and continuous deployment. Click [here] to know more about how it works. 
-    (https://github.com/se701-group6/se701-assignment1/wiki/DevOps)
+    team is in charge of continuous integration and continuous deployment. Click [here](https://github.com/se701-group6/se701-assignment1/wiki/DevOps) to know more about how it works. 
+    
   - Documentation: An issue with this label means it relates to documentation.
   - Duplicate: 
   - Enhancement:
