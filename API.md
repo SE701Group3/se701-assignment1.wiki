@@ -1,4 +1,4 @@
-# /api/post<br>
+# /api/posts<br>
 Method: GET<br>
 Purpose: Use this API to load all posts stored on the server.<br>
 
@@ -16,7 +16,7 @@ Return Parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
-GET /api/post
+GET /api/posts
 
 Response:<br>
 ```
@@ -40,7 +40,7 @@ Status codes:<br>
 
 `500 Internal Server Error`: Occurs when the request was unsuccessful<br>
 
-# /api/post<br>
+# /api/posts<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new post to the server.<br>
 
@@ -64,7 +64,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/post<br>
+POST /api/posts<br>
 
 Body:<br>
 ```
@@ -96,7 +96,7 @@ Status codes:<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
-# /api/post/{id}<br>
+# /api/posts/{id}<br>
 Method : GET<br>
 Purpose: Use this API to fetch a single post in detail, including it's comments.<br>
 
@@ -118,7 +118,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-GET /api/post/{id}<br>
+GET /api/posts/{id}<br>
 
 Response:<br>
 ```
@@ -146,7 +146,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/post/{id}<br>
+# /api/posts/{id}<br>
 Method : PUT<br>
 Purpose: Use this API to update an existing post.<br>
 Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
@@ -163,7 +163,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-PUT /api/post/{id}<br>
+PUT /api/posts/{id}<br>
 
 Body:<br>
 ```
@@ -185,7 +185,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/post/{id}<br>
+# /api/posts/{id}<br>
 Method : DELETE<br>
 Purpose: Use this API to delete an existing post.<br>
 
@@ -195,7 +195,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-DELETE /api/post/{id}<br>
+DELETE /api/posts/{id}<br>
 
 Response:<br>
 ```
@@ -209,7 +209,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/post/{id}/comment<br>
+# /api/posts/{id}/comment<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new comment to the server.<br>
 
@@ -225,7 +225,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/post/{id}/comment<br>
+POST /api/posts/{id}/comment<br>
 
 Body:<br>
 ```
@@ -247,7 +247,7 @@ Status codes:<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
-# /api/post/{id}/upvote<br>
+# /api/posts/{id}/upvote<br>
 Method : PUT<br>
 Purpose: Use this API to upvote an existing post.<br>
 
@@ -264,7 +264,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-PUT /api/post/{id}/upvote<br>
+PUT /api/posts/{id}/upvote<br>
 
 Body:<br>
 ```
