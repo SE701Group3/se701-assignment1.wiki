@@ -6,7 +6,7 @@
 * [Best Practices](https://github.com/se701-group6/se701-assignment1/wiki/Best-Practices)
 * [Tech](https://github.com/se701-group6/se701-assignment1/wiki/Tech)
     * [Frontend](https://github.com/se701-group6/se701-assignment1/wiki/Frontend)
-        * [UI Mockups](https://github.com/se701-group6/se701-assignment1/wiki/UI-Mock-Ups)
+        * [UI Mock-Ups](https://github.com/se701-group6/se701-assignment1/wiki/UI-Mock-Ups)
     * [Backend](https://github.com/se701-group6/se701-assignment1/wiki/Backend)
     * [API](https://github.com/se701-group6/se701-assignment1/wiki/API)
     * [DevOps](https://github.com/se701-group6/se701-assignment1/wiki/DevOps)
