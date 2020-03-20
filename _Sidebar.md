@@ -8,6 +8,7 @@
     * [Frontend](https://github.com/se701-group6/se701-assignment1/wiki/Frontend)
         * [UI Mock-Ups](https://github.com/se701-group6/se701-assignment1/wiki/UI-Mock-Ups)
     * [Backend](https://github.com/se701-group6/se701-assignment1/wiki/Backend)
-    * [API](https://github.com/se701-group6/se701-assignment1/wiki/API)
+        * [API](https://github.com/se701-group6/se701-assignment1/wiki/API)
     * [DevOps](https://github.com/se701-group6/se701-assignment1/wiki/DevOps)
     * [Github Issues](https://github.com/se701-group6/se701-assignment1/wiki/Github-Issues)
+    * [Disable GitHub Actions for your fork](https://github.com/se701-group6/se701-assignment1/wiki/Disable-GitHub-Actions-for-your-fork)
