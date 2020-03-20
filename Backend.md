@@ -63,7 +63,7 @@ It is important that you include `process.env.NODE_ENV = "test"` as NODE_ENV is 
 
 ### Integration
 * A integration test should verify that an API performs is specified behavior. You should check the returned status code and response body, given various different inputs.
-* Integration tests should use the `supertest` iibrary. You can call any API as follows 
+* Integration tests should use the `supertest` library. You can call any API as follows 
 ```
 await supertest(app).post("/posts").send(postData)
 ```
