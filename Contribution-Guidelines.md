@@ -6,7 +6,7 @@ We use GitHub to host and maintain our codebase. We also use GitHub to track iss
 
 ## Pull Requests
 Your contributions are welcome!
-1. Fork the repo and create your branch from `master`. You may want to [disable GitHub actions](https://github.com/se701-group6/se701-assignment1/wiki/Disable-GitHub-Actions-for-your-fork) for your fork.
+1. Clone the repo and create your branch from `master`.
 2. If you've added code that should be tested, add tests.
 3. If you've changed APIs, update the documentation.
 4. Ensure the test suite passes.
