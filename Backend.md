@@ -10,7 +10,7 @@ Please have the following software installed on your computer before following a
 # Running backend locally
 1. Navigate into `se701-assignment/server` in your terminal
 2. Run `npm install` to install the dependencies for this project
-3. Start the MongoDB database locally. You can find instructions on their website for [Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition), [Mac](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition) and [Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
+3. Start the MongoDB database locally. You can find instructions on their website for [Windows](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#run-mongodb-community-edition-as-a-windows-service), [Mac](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/#run-mongodb-community-edition) and [Linux](https://docs.mongodb.com/manual/administration/install-on-linux/)
 4. Create the `/server/.env` file with the following contents if it doesn't already exist:
    ```
    DATABASE_URL=mongodb://127.0.0.1:27017/
