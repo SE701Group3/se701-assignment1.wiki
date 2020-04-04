@@ -1,4 +1,4 @@
-#Assignment 2 Meeting 3: 1/4/2020  
+# Assignment 2 Meeting 3: 1/4/2020  
 
 Present Members: Jacob Allen, Chuyang Chen, Ming Chen, Hassaan Mirza, William Shin, Lin Shi, Eric Leung, George McElrean, Brian Nguyen, Kungeng Wu, Liam Caldwell  
 
@@ -20,7 +20,7 @@ Aim for Next Meeting:
 Both teams will look at the above-detailed issues for Stretch 1
 Back-end will look at implementing what already exists for add update delete new, contributing where necessary, front-end will look at how to implement that
 
-#A2 Meeting 2: 30/3/2020
+# A2 Meeting 2: 30/3/2020
 Present Members: Jacob Allen, Liam Caldwell, Chuyang Chen, Ming Chen, Grace Cocks, Miles-Erwin Atmore, Eric Leung, Nidhinesh Nand, Brian Nguyen, George McErlean, Hassaan Mirza, Summer Ren, Lin Shi, William Shin, Ahmad Umar
 Aim of Meeting:
 Elaborating on how to progress forward with work on the new repo
@@ -49,9 +49,9 @@ Meet with people in Group 4 to ensure they are setting up the database correctly
 Find out from people in Group 6 what issues still need working on and which are mostly complete
 Start working on the issues
 
-#A2 Meeting 1: 26/3/2020
+# A2 Meeting 1: 26/3/2020
 
-Aim of Meeting:
+## Aim of Meeting:
 How to fix organisation issues from last time
 Cleaning up the issues to make sure all label setting up is done correctly
 
@@ -68,7 +68,7 @@ Work for the first two weeks, which will likely creep into the third week. Then 
 The new project doesn’t have a testing suite, so the testing team should split into front-end and backend.
 Wanna add login by using existing firebase stuff (Could use Google’s OAuth)
 
-Aim for Next Meeting:
+## Aim for Next Meeting:
 Fork the repo
 Compile the code and run the application
 List things they find missing
