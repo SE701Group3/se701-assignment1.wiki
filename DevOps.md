@@ -2,6 +2,7 @@
 * Heroku - Cloud platform for hosting applications
 * MongoDB Atlas - Cloud database
 * Github Actions - Run tasks automatically
+* Firebase - Authentication  
 
 
 # Continuous Integration
@@ -9,6 +10,11 @@ The Continuous Integration Pipeline ensures that any changes to code is tested b
 
 ## Workflow
 Pull request created -> Run build -> Run unit tests -> Only allow merge to master if tests pass
+
+## Firebase
+To run for firebaseConfig, (in order to use the authentication present), need to 'npm install' for Firebase, and create a '.env' inside the 'frontend/' folder.   
+The contents of the '.env' are as follows.
+'REACT_APP_FIREBASE_CONFIG=eyJhcGlLZXkiOiJBSXphU3lEeTZmR0NMSlo0MGtHdDVvTjNjc0JsbGRTS1o2T1ZtSzQiLCJhdXRoRG9tYWluIjoidGhyZWFkZXItNjllODEuZmlyZWJhc2VhcHAuY29tIiwiZGF0YWJhc2VVUkwiOiJodHRwczovL3RocmVhZGVyLTY5ZTgxLmZpcmViYXNlaW8uY29tIiwicHJvamVjdElkIjoidGhyZWFkZXItNjllODEiLCJzdG9yYWdlQnVja2V0IjoidGhyZWFkZXItNjllODEuYXBwc3BvdC5jb20iLCJtZXNzYWdpbmdTZW5kZXJJZCI6IjIzMzYyOTQ5NTkzNiIsImFwcElkIjoiMToyMzM2Mjk0OTU5MzY6d2ViOmJmNjEyZDUwNzVhN2I3MzA3NzJjNjUiLCJtZWFzdXJlbWVudElkIjoiRy1RRDRTVEtWWjRRIn0='
 
 ## Documentation
 ### GitHub Actions
