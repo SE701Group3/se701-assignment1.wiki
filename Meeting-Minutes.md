@@ -1,3 +1,81 @@
+#Assignment 2 Meeting 3: 1/4/2020  
+
+Present Members: Jacob Allen, Chuyang Chen, Ming Chen, Hassaan Mirza, William Shin, Lin Shi, Eric Leung, George McElrean, Brian Nguyen, Kungeng Wu, Liam Caldwell  
+
+Aim of Meeting:  
+Finalising new team structure  
+Looking at how to progress forward with the project  
+
+Main Points Discussed:  
+Nidhinesh Nand, Eric Leung, and Lin Shi will be joining front-end, Rajan will be joining back-end
+Project will progress forward in 4 6 day sprints, starting 2nd of April and finishing 25th April, so as to leave a week for writing the A2 essay
+Issue structure will follow on from what Group 6 had, making large issues for features (back-end + front-end) and making children issues for back-end work on that and front-end work on that respectively, blocking the issue until the children issues are complete
+Will categorise issues under Milestones on GitHub, with each stretch being its own milestone
+Will use the Projects tab on Github perhaps to categorise the issues as per Documentation Tasks and Code related tasks
+From future work laid out by previous developers, front-end will focus on implementing upvotes and hierarchal comments, the backend will work on implementing APIs for comments and sub comments
+
+
+
+Aim for Next Meeting:
+Both teams will look at the above-detailed issues for Stretch 1
+Back-end will look at implementing what already exists for add update delete new, contributing where necessary, front-end will look at how to implement that
+
+#A2 Meeting 2: 30/3/2020
+Present Members: Jacob Allen, Liam Caldwell, Chuyang Chen, Ming Chen, Grace Cocks, Miles-Erwin Atmore, Eric Leung, Nidhinesh Nand, Brian Nguyen, George McErlean, Hassaan Mirza, Summer Ren, Lin Shi, William Shin, Ahmad Umar
+Aim of Meeting:
+Elaborating on how to progress forward with work on the new repo
+Re-organizing team structure
+
+Main Points Discussed:
+Discussing installing mongo to run the database
+Inviting people o the organisation in order to be contributing
+Issues on the Github page
+See if everyone’s in the organization or not
+Hassaan made overall project admin, Ming made back-end lead, Brian stays front-end lead
+From testing team: Summer joins front-end team, backend team welcomes Ahmad, Lin Shi, and Elliot. Rajan unconfirmed
+Splitting issues that are both backend and frontend so that people can have them split into backend and frontend
+Potential ideas for progressing forward on Threader:
+Need authentication
+Can post anonymously
+Upvoting if you’re logged in
+Posting images
+If you click reply, and sub reply, it chains to the end
+Making an s3 client in your backend, where you can store all of your image data
+Amazon user management
+
+Aim for Next Meeting:
+Everyone needs to fork the repo properly
+Meet with people in Group 4 to ensure they are setting up the database correctly
+Find out from people in Group 6 what issues still need working on and which are mostly complete
+Start working on the issues
+
+#A2 Meeting 1: 26/3/2020
+
+Aim of Meeting:
+How to fix organisation issues from last time
+Cleaning up the issues to make sure all label setting up is done correctly
+
+Main Points Discussed:
+Have a couple of people from each team talking, the rest are all muted
+Going over the new repo
+Hassaan and William will be the Zoom meeting co-ordinators
+Meetings will be every 4 day
+Start this off on Monday
+Set up and look around the repo
+Have a meeting on Monday and discuss the features we wanna add, and where we wanna take the repo  (We haven’t been added as members of the organisation yet)
+We have it well laid out as to what we wanna do, so we should walk in knowing what we’re doing
+Work for the first two weeks, which will likely creep into the third week. Then everyone will have the time of the whole report
+The new project doesn’t have a testing suite, so the testing team should split into front-end and backend.
+Wanna add login by using existing firebase stuff (Could use Google’s OAuth)
+
+Aim for Next Meeting:
+Fork the repo
+Compile the code and run the application
+List things they find missing
+Ensure everyone reads documentation to follow
+Familiarise yourself with the OSS workflow
+
+
 # Meeting #3 Details
 Date: Tuesday 17 March  
 Location: 303-155    
