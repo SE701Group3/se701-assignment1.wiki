@@ -4,7 +4,7 @@
 * [Contribution Guidelines](https://github.com/se701-group6/se701-assignment1/wiki/Contribution-Guidelines)
 * [Meeting Minutes](https://github.com/se701-group6/se701-assignment1/wiki/Meeting-Minutes)
 * [Best Practices](https://github.com/se701-group6/se701-assignment1/wiki/Best-Practices)
-* [Git Workflow](Google.com)
+* [Git Workflow]()
 * [Tech](https://github.com/se701-group6/se701-assignment1/wiki/Tech)
     * [Frontend](https://github.com/se701-group6/se701-assignment1/wiki/Frontend)
         * [UI Mock-Ups](https://github.com/se701-group6/se701-assignment1/wiki/UI-Mock-Ups)
