@@ -122,7 +122,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-`GET /api/posts/{id}`<br>
+`GET /api/posts/426`<br>
 
 Response:<br>
 ```
@@ -168,7 +168,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-`PUT /api/posts/{id}`<br>
+`PUT /api/posts/b264784c`<br>
 
 Body:<br>
 ```
@@ -203,7 +203,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-`DELETE /api/posts/{id}`<br>
+`DELETE /api/posts/b742685b`<br>
 
 Response:<br>
 ```
@@ -247,7 +247,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-`PUT /api/posts/{id}/upvote`<br>
+`PUT /api/posts/426/upvote`<br>
 
 Body:<br>
 ```
@@ -303,7 +303,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST `/api/posts/{id}/comment`<br>
+POST `/api/posts/11/comment`<br>
 
 Body:<br>
 ```
