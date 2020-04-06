@@ -258,7 +258,7 @@ Send parameters:
 |---|---|---|
 |_id|String|The selected post's ID|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
-|upvote|Bool|Whether this is an upvote or a downvote. True-upvote,False-downvote|
+|upvote|Bool|Whether this is an upvote or a downvote. 'true'-upvote, 'false'-downvote|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -285,7 +285,7 @@ Body:<br>
 {
    "_id": "426",
    "upvote_type": "clap",
-   "upvote": True
+   "upvote": true
 }
 ```
 
