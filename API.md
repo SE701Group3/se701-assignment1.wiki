@@ -358,9 +358,9 @@ Response:<br>
 ```
 Status codes:<br>
 
-`200 OK`: Occurs when specific post has been updated<br>
+`200 OK`: Occurs when specific comment has been updated<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
-`404 Not Found`: Occurs when requested post doesn't exist<br>
+`404 Not Found`: Occurs when requested comment doesn't exist<br>
 
