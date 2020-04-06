@@ -326,7 +326,7 @@ Status codes:<br>
 `400 Bad Request`: Occurs when request is missing information<br>
 
 ## Update Comment
-Endpoint: `/api/posts/{id}/comment`<br>
+Endpoint: `/api/comments/{id}`<br>
 Method  : PUT<br>
 Purpose : Use this API to edit an existing comment.<br>
 
