@@ -287,14 +287,14 @@ Status codes:<br>
 # Comments
 
 ## Add Comment
-Endpoint: `/api/posts/{id}/comment`<br>
+Endpoint: `/api/comments`<br>
 Method  : POST<br>
 Purpose : Use this API to transmit a new comment to the server.<br>
 
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|children_id (optional)|String|The ID of the parent comment (if applicable)|
+|parentID |String|The ID of the comment.|
 |body|String|The body of the comment.|
 
 Return parameters:
@@ -303,12 +303,12 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST `/api/posts/11/comment`<br>
+POST `/api/comments`<br>
 
 Body:<br>
 ```
 {
-  "children_id": "11",
+  "parentID": "11",
   "body": "Bye world!"
 }
 ```
