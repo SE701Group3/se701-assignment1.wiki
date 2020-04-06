@@ -1,4 +1,5 @@
-# /api/posts<br>
+# Posts
+## /api/posts<br>
 Method: GET<br>
 Purpose: Use this API to load all posts stored on the server.<br>
 
@@ -40,7 +41,7 @@ Status codes:<br>
 
 `500 Internal Server Error`: Occurs when the request was unsuccessful<br>
 
-# /api/posts<br>
+## /api/posts<br>
 Method : POST<br>
 Purpose: Use this API to transmit a new post to the server.<br>
 
@@ -96,7 +97,7 @@ Status codes:<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
-# /api/posts/{id}<br>
+## /api/posts/{id}<br>
 Method : GET<br>
 Purpose: Use this API to fetch a single post in detail, including it's comments.<br>
 
@@ -146,7 +147,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/posts/{id}<br>
+## /api/posts/{id}<br>
 Method : PUT<br>
 Purpose: Use this API to update an existing post.<br>
 Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
@@ -187,7 +188,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/posts/{id}<br>
+## /api/posts/{id}<br>
 Method : DELETE<br>
 Purpose: Use this API to delete an existing post.<br>
 
@@ -211,45 +212,7 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-# /api/posts/{id}/comment<br>
-Method : POST<br>
-Purpose: Use this API to transmit a new comment to the server.<br>
-
-Send parameters:
-|Parameter Name|Format|Purpose|
-|---|---|---|
-|children_id (optional)|String|The ID of the parent comment (if applicable)|
-|body|String|The body of the comment.|
-
-Return parameters:
-|Parameter Name|Format|Purpose|
-|---|---|---|
-|message (optional)|String|Contains error message (if applicable)|
-
-_Example:_<br>
-POST /api/posts/{id}/comment<br>
-
-Body:<br>
-```
-{
-  "children_id": "11",
-  "body": "Bye world!"
-}
-```
-
-Response:<br>
-```
-{
-  "message": "..."
-}
-```
-Status codes:<br>
-
-`201 Created`: Occurs when the new comment is successfully created and saved to MongoDB<br>
-
-`400 Bad Request`: Occurs when request is missing information<br>
-
-# /api/posts/{id}/upvote<br>
+## /api/posts/{id}/upvote<br>
 Method : PUT<br>
 Purpose: Use this API to upvote an existing post.<br>
 
@@ -314,3 +277,44 @@ Status codes:<br>
 `200 OK`: Occurs when specific post has been updated<br>
 
 `400 Bad Request`: Occurs when requested upvote type is invalid<br>
+
+# Comments
+
+## /api/posts/{id}/comment<br>
+Method : POST<br>
+Purpose: Use this API to transmit a new comment to the server.<br>
+
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|children_id (optional)|String|The ID of the parent comment (if applicable)|
+|body|String|The body of the comment.|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+POST /api/posts/{id}/comment<br>
+
+Body:<br>
+```
+{
+  "children_id": "11",
+  "body": "Bye world!"
+}
+```
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
+Status codes:<br>
+
+`201 Created`: Occurs when the new comment is successfully created and saved to MongoDB<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
