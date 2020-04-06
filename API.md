@@ -364,3 +364,29 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested comment doesn't exist<br>
 
+## Delete Comment
+Endpoint: `/api/comments/{id}`<br>
+Method  : DELETE<br>
+Purpose : Use this API to delete an existing comment. Comments with no children will be entirely deleted. Comments with children will have comment body deleted so we can retain nested structure<br>
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+`DELETE /api/comments/b742685b`<br>
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
+Status codes:<br>
+
+`200 OK`: Occurs when specific comment has been deleted<br>
+
+`404 Not Found`: Occurs when requested comment doesn't exist<br>
+
+
