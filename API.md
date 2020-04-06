@@ -1,7 +1,8 @@
 # Posts
-## /api/posts<br>
-Method: GET<br>
-Purpose: Use this API to load all posts stored on the server.<br>
+## Get All Posts<br>
+Endpoint: `/api/posts`<br>
+Method  : GET<br>
+Purpose : Use this API to load all posts stored on the server.<br>
 
 Return Parameters:
 |Parameter Name|Format|Purpose|
@@ -41,9 +42,10 @@ Status codes:<br>
 
 `500 Internal Server Error`: Occurs when the request was unsuccessful<br>
 
-## /api/posts<br>
-Method : POST<br>
-Purpose: Use this API to transmit a new post to the server.<br>
+## New Post
+Endpoint: `/api/posts`<br>
+Method  : POST<br>
+Purpose : Use this API to transmit a new post to the server.<br>
 
 Send parameters:
 |Parameter Name|Format|Purpose|
@@ -97,9 +99,10 @@ Status codes:<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
-## /api/posts/{id}<br>
-Method : GET<br>
-Purpose: Use this API to fetch a single post in detail, including it's comments.<br>
+## Get Single Post
+Endpoint: `/api/posts/{id}`<br>
+Method  : GET<br>
+Purpose : Use this API to fetch a single post in detail, including it's comments.<br>
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -147,9 +150,10 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-## /api/posts/{id}<br>
-Method : PUT<br>
-Purpose: Use this API to update an existing post.<br>
+## Update Post
+Endpoint: `/api/posts/{id}`<br>
+Method  : PUT<br>
+Purpose : Use this API to update an existing post.<br>
 Not all fields will be editable(date_created,id) and will be simply be used for verifying the correct post has been selected.
 
 Send parameters:
@@ -188,9 +192,10 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-## /api/posts/{id}<br>
-Method : DELETE<br>
-Purpose: Use this API to delete an existing post.<br>
+## Delete Post
+Endpoint: `/api/posts/{id}`<br>
+Method  : DELETE<br>
+Purpose : Use this API to delete an existing post.<br>
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -212,9 +217,10 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
-## /api/posts/{id}/upvote<br>
-Method : PUT<br>
-Purpose: Use this API to upvote an existing post.<br>
+## Upvote Post
+Endpoint: `/api/posts/{id}/upvote`<br>
+Method  : PUT<br>
+Purpose : Use this API to upvote an existing post.<br>
 
 Send parameters:
 |Parameter Name|Format|Purpose|
@@ -280,9 +286,10 @@ Status codes:<br>
 
 # Comments
 
-## /api/posts/{id}/comment<br>
-Method : POST<br>
-Purpose: Use this API to transmit a new comment to the server.<br>
+## Add Comment
+Endpoint: `/api/posts/{id}/comment`<br>
+Method  : POST<br>
+Purpose : Use this API to transmit a new comment to the server.<br>
 
 Send parameters:
 |Parameter Name|Format|Purpose|
@@ -317,4 +324,11 @@ Status codes:<br>
 `201 Created`: Occurs when the new comment is successfully created and saved to MongoDB<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
+
+## Update Comment
+Endpoint: `/api/posts/{id}/comment`<br>
+Method  : PUT<br>
+Purpose : Use this API to edit an existing comment.<br>
+
+//TODO
 
