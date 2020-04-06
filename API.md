@@ -18,7 +18,7 @@ Return Parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example_:<br>
-GET /api/posts
+`GET /api/posts`
 
 Response:<br>
 ```
@@ -67,7 +67,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/posts<br>
+`POST /api/posts`<br>
 
 Body:<br>
 ```
@@ -122,7 +122,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-GET /api/posts/{id}<br>
+`GET /api/posts/{id}`<br>
 
 Response:<br>
 ```
@@ -168,7 +168,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-PUT /api/posts/{id}<br>
+`PUT /api/posts/{id}`<br>
 
 Body:<br>
 ```
@@ -203,7 +203,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-DELETE /api/posts/{id}<br>
+`DELETE /api/posts/{id}`<br>
 
 Response:<br>
 ```
@@ -247,7 +247,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-PUT /api/posts/{id}/upvote<br>
+`PUT /api/posts/{id}/upvote`<br>
 
 Body:<br>
 ```
@@ -303,7 +303,7 @@ Return parameters:
 |message (optional)|String|Contains error message (if applicable)|
 
 _Example:_<br>
-POST /api/posts/{id}/comment<br>
+POST `/api/posts/{id}/comment`<br>
 
 Body:<br>
 ```
@@ -330,5 +330,37 @@ Endpoint: `/api/posts/{id}/comment`<br>
 Method  : PUT<br>
 Purpose : Use this API to edit an existing comment.<br>
 
-//TODO
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|commentBody|String|The new body text of the selected comment|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+`PUT /api/comments/4536`<br>
+
+Body:<br>
+```
+{
+   "commentBody": "I'm really hungry"
+}
+```
+
+Response:<br>
+```
+{
+  "message": "..."
+}
+```
+Status codes:<br>
+
+`200 OK`: Occurs when specific post has been updated<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
+`404 Not Found`: Occurs when requested post doesn't exist<br>
 
