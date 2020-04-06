@@ -1,3 +1,26 @@
+# Assignment 2 Meeting #4:
+## Meeting Details
+Date: 6/4/2020  
+Location: Zoom  
+Time Started: 4:15 pm  
+Time Ended: 5:15 pm  
+
+## Aim of Meeting:  
+- Checking progress with Stretch 1
+
+## Minutes  
+Status Update  
+- William has set up authentication using Firebase
+- Backend is tracking well, working on APIs for updating and deleting comments
+- Frontend progress well, PRs merged for edit button and edit API call
+- All issues that aren't completed with be moved to next stretch
+- Jacob reports issues with CI/CD Heroku, might need to make a new account for merges. He will investigate
+
+
+
+## Aim for Next Meeting:
+- Next meeting will be post-Stretch 1 deadline, so we will assess progress with that and see what needs to be done for Stretch 2
+
 # Assignment 2 Meeting #3:
 ## Meeting Details
 Date: 1/4/2020  
