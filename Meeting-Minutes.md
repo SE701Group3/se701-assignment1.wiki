@@ -1,3 +1,25 @@
+# Assignment 2 Meeting #5:
+## Meeting Details
+Date: 8/4/2020  
+Location: Zoom  
+Time Started: 1:05 pm  
+Time Ended: 1:35 pm  
+
+## Aim of Meeting:  
+- Recapping Stretch 1
+- Looking at what to do for Stretch 2
+
+## Minutes  
+Status Update  
+- Backend has completed most issues assigned thus far, just have comment endpoints remaining. Elliot will be working on that, Liam extends his apologies as he will be busy elsewhere till Friday
+- For Frontend, Eric has working on the comments Preloader, George working on Edit Post, Kungeng is working on subcomments UI, David working on edit preloader
+- Nidhi will investigate with William what there is to do for authentication
+- Main goals for this stretch will be: Completing all issues from Stretch 1, integrating authentication, and subthreaders
+
+
+## Aim for Next Meeting:
+- Next meeting will be to assess progress with Stretch 2
+
 # Assignment 2 Meeting #4:
 ## Meeting Details
 Date: 6/4/2020  
@@ -10,7 +32,6 @@ Time Ended: 5:15 pm
 
 ## Minutes  
 Status Update  
-- William has set up authentication using Firebase
 - Backend is tracking well, working on APIs for updating and deleting comments
 - Frontend progress well, PRs merged for edit button and edit API call
 - All issues that aren't completed with be moved to next stretch
