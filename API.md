@@ -25,13 +25,22 @@ Response:<br>
 {
    "post": [
     {
-      "_id": "426",
-      "title": "...",
-      "body": "...",
-      "upvotes_clap": 2,
-      "upvotes_laugh": 4,
-      "upvotes_sad": 0,
-      "date_created": "2020-03-12T03:26:09.094Z"
+       "upvotes_clap": 1,
+        "upvotes_laugh": 0,
+        "upvotes_sad": 1,
+        "children": [],
+        "_id": "5e82fb3f6772ac04a0cba002",
+        "comment_id": [
+            "5e8352666772ac04a0cba003",
+            "5e8352736772ac04a0cba004",
+            "5e8352876772ac04a0cba005",
+            "5e83529b6772ac04a0cba006"
+        ],
+        "title": "......",
+        "body": "..........",
+        "date_created": "2020-03-31T08:11:43.491Z",
+        "updatedAt": "2020-03-31T14:24:27.479Z",
+        "__v": 0
     }
   ]
 }
@@ -82,13 +91,16 @@ Response:<br>
 {
   "post": [
     {
-      "_id": "426",
-      "title": "...",
-      "body": "...",
-      "upvotes_clap": 2,
-      "upvotes_laugh": 4,
-      "upvotes_sad": 0,
-      "date_created": "2020-03-12T03:26:09.094Z"
+      "upvotes_clap": 0,
+    "upvotes_laugh": 0,
+    "upvotes_sad": 0,
+    "children": [],
+    "_id": "5e9403f0b7e89d63ace02ee6",
+    "title": "Testing",
+    "body": "Testing :)",
+    "date_created": "2020-04-13T06:17:20.301Z",
+    "updatedAt": "2020-04-13T06:17:20.301Z",
+    "__v": 0
     }
   ]
 }
@@ -127,21 +139,43 @@ _Example:_<br>
 Response:<br>
 ```
 {
-   "_id": "426",
-   "title": "...",
-   "body": "....",
-   "date_created": "2020-03-12T03:26:09.094Z",
-   "upvotes_clap": 2,
-   "upvotes_laugh": 10,
-   "upvotes_sad": 0,
-   "comments": [
-    {
-      "_id": "1",
-      "body": "....",
-      "date_created": "2020-03-12T07:54:15.094Z",
-      "children": [array of comment objects]
-    }
-  ]
+    "_id": "5e9403f0b7e89d63ace02ee6",
+    "title": "Testing",
+    "body": "Testing :)",
+    "upvotes_clap": 1,
+    "upvotes_laugh": 1,
+    "upvotes_sad": 1,
+    "date_created": "2020-04-13T06:17:20.301Z",
+    "comments": [
+        {
+            "children": [
+                {
+                    "children": [],
+                    "_id": "5e9415b4b7e89d63ace02ee8",
+                    "parentID": "5e9415a9b7e89d63ace02ee7",
+                    "body": "hah! Congrats man",
+                    "date_created": "2020-04-13T07:33:08.942Z",
+                    "updatedAt": "2020-04-13T07:33:08.942Z",
+                    "__v": 0
+                },
+                {
+                    "children": [],
+                    "_id": "5e941601b7e89d63ace02ee9",
+                    "parentID": "5e9415a9b7e89d63ace02ee7",
+                    "body": "lol",
+                    "date_created": "2020-04-13T07:34:25.095Z",
+                    "updatedAt": "2020-04-13T07:34:25.095Z",
+                    "__v": 0
+                }
+            ],
+            "_id": "5e9415a9b7e89d63ace02ee7",
+            "parentID": "5e9403f0b7e89d63ace02ee6",
+            "body": "Hey it's working",
+            "date_created": "2020-04-13T07:32:57.701Z",
+            "updatedAt": "2020-04-13T07:34:25.108Z",
+            "__v": 0
+        }
+    ]
 }
 ```
 Status codes:<br>
