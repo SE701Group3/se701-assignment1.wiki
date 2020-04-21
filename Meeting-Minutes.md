@@ -16,6 +16,9 @@ Status Update
  Ming and Brian to decide what day to lock repo. Friday being considered. 24/4/2020.  Change front-end to send along auth token. Just handle the errors of that.  
 - Demo for A2 to consist of Eric for front-end and Ming for back-end talking about each of their sides and future work. Demo slides to be done by Sunday of this week, 26/4/2020.
 
+## Aim for Next Meeting:
+- Wrap up A2
+
 
 # Assignment 2 Meeting #6:
 ## Meeting Details
