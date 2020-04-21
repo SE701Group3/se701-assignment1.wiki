@@ -260,7 +260,7 @@ Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
-|upvote|Bool|Whether this is an upvote or a downvote. 'true'-upvote, 'false'-downvote|
+|upvote|Bool|Whether this is an upvote or a downvote. '1'-upvote, '0'-downvote|
 
 Return parameters:
 |Parameter Name|Format|Purpose|
