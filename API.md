@@ -259,7 +259,6 @@ Purpose : Use this API to upvote an existing post.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
-|_id|String|The selected post's ID|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
 |upvote|Bool|Whether this is an upvote or a downvote. 'true'-upvote, 'false'-downvote|
 
