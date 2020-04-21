@@ -1,3 +1,45 @@
+# Assignment 2 Meeting #7:
+## Meeting Details
+Date: 21/4/2020  
+Location: Zoom  
+Time Started: 4:10 pm  
+Time Ended: 4:45 pm  
+
+## Aim of Meeting:  
+- Recapping Stretch 3
+- Looking at what to do for Stretch 4
+
+## Minutes  
+Status Update  
+- Stretch 3, completed. Auth mostly done for backend, looking at upvotes right now.  Rajan is on that. At the moment, can only edit and delete stuff if you're auth.  
+- Auth token stuff has been resolved, Rajan has checked it and it works fine.  
+ Ming and Brian to decide what day to lock repo. Friday being considered. 24/4/2020.  Change front-end to send along auth token. Just handle the errors of that.  
+- Demo for A2 to consist of Eric for front-end and Ming for back-end talking about each of their sides and future work. Demo slides to be done by Sunday of this week, 26/4/2020.
+
+
+# Assignment 2 Meeting #6:
+## Meeting Details
+Date: 15/4/2020  
+Location: Zoom  
+Time Started: 1:05 pm  
+Time Ended: 1:40 pm  
+
+## Aim of Meeting:  
+- Recapping Stretch 2
+- Looking at what to do for Stretch 3
+
+## Minutes  
+Status Update  
+- William done middleware. When frontend does an auth call, it'll go through that.  
+- Waiting on frontend to change up their APIs to send auth tokens, so that everything doesn't break when merged.  
+- Primary focus this stretch: getting all the authentication stuff done. Once that's done, we can call it a day on features.  
+- Got structure of endpoint set up for user profiles. Hardcode in stuff and then remove it. Send the login along with the endpoint, so if a comment is made by a specific person, just add it in.  
+- Need to update posts endpoint to use the subthreads. No hosts associated with any subthreads. Ahmad attempting to update the Wiki. Update posts to include which subthreads. If that gets changed, front-end will need to do that.  
+- Jacob suggests adding the ability to send an Auth token, but don’t reject if it doesn’t have one, so that frontend can work on that without worrying about stuff crashing if other stuff hasn’t been implemented yet.  
+- Fine for Nidhi to focus on subthreaders for the remainder of this stretch.  
+## Aim for Next Meeting:
+- Next meeting will be to assess progress with Stretch 3
+
 # Assignment 2 Meeting #5:
 ## Meeting Details
 Date: 8/4/2020  
