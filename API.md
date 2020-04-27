@@ -11,6 +11,7 @@ Return Parameters:
 |post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
+|post.sub_thread|String|The sub thread the post belongs to|
 |post.upvotes_clap|Number|The number of clap upvotes this post has|
 |post.upvotes_laugh|Number|The number of laugh upvotes this post has|
 |post.upvotes_sad|Number|The number of sad upvotes this post has|
@@ -24,22 +25,21 @@ Response:<br>
 ```
 {
    "post": [
-    {
-       "upvotes_clap": 1,
+      {
+        "upvotes_clap": 0,
         "upvotes_laugh": 0,
-        "upvotes_sad": 1,
-        "children": [],
-        "_id": "5e82fb3f6772ac04a0cba002",
-        "comment_id": [
-            "5e8352666772ac04a0cba003",
-            "5e8352736772ac04a0cba004",
-            "5e8352876772ac04a0cba005",
-            "5e83529b6772ac04a0cba006"
+        "upvotes_sad": 0,
+        "children": [
+            "5ea66ea262e1931430026ccc",
+            "5ea66f0762e1931430026cce"
         ],
-        "title": "......",
-        "body": "..........",
-        "date_created": "2020-03-31T08:11:43.491Z",
-        "updatedAt": "2020-03-31T14:24:27.479Z",
+        "_id": "5ea66e8b62e1931430026ccb",
+        "title": "New Post in Subthread1",
+        "body": "Hey testing this post.",
+        "author": "5ea447fb7728645a4421240f",
+        "sub_thread": "SubThread1",
+        "date_created": "2020-04-27T05:32:59.843Z",
+        "updatedAt": "2020-04-27T05:35:03.964Z",
         "__v": 0
     }
   ]
@@ -59,8 +59,10 @@ Purpose : Use this API to transmit a new post to the server.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|Authorisation header|String|Authorization token of the user|
 |title|String|The title of the post|
 |body|String|The body of the post.|
+
 
 Return parameters:
 |Parameter Name|Format|Purpose|
@@ -69,6 +71,7 @@ Return parameters:
 |post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
+|post.author|String|The author's id|
 |post.upvotes_clap|Number|The number of clap upvotes this post has|
 |post.upvotes_laugh|Number|The number of laugh upvotes this post has|
 |post.upvotes_sad|Number|The number of sad upvotes this post has|
@@ -91,15 +94,16 @@ Response:<br>
 {
   "post": [
     {
-      "upvotes_clap": 0,
+    "upvotes_clap": 0,
     "upvotes_laugh": 0,
     "upvotes_sad": 0,
     "children": [],
-    "_id": "5e9403f0b7e89d63ace02ee6",
-    "title": "Testing",
-    "body": "Testing :)",
-    "date_created": "2020-04-13T06:17:20.301Z",
-    "updatedAt": "2020-04-13T06:17:20.301Z",
+    "_id": "5ea447fb7728645a44212410",
+    "title": "Testing 26/04/20",
+    "body": "Testing body :)",
+    "author": "5ea447fb7728645a4421240f",
+    "date_created": "2020-04-25T14:23:55.303Z",
+    "updatedAt": "2020-04-25T14:23:55.303Z",
     "__v": 0
     }
   ]
@@ -139,40 +143,44 @@ _Example:_<br>
 Response:<br>
 ```
 {
-    "_id": "5e9403f0b7e89d63ace02ee6",
-    "title": "Testing",
-    "body": "Testing :)",
-    "upvotes_clap": 1,
-    "upvotes_laugh": 1,
-    "upvotes_sad": 1,
-    "date_created": "2020-04-13T06:17:20.301Z",
+    "author": "5ea447fb7728645a4421240f",
+    "_id": "5ea66e8b62e1931430026ccb",
+    "title": "New Post in Subthread1",
+    "body": "Hey testing this post.",
+    "upvotes_clap": 0,
+    "upvotes_laugh": 0,
+    "upvotes_sad": 0,
+    "date_created": "2020-04-27T05:32:59.843Z",
     "comments": [
         {
             "children": [
                 {
                     "children": [],
-                    "_id": "5e9415b4b7e89d63ace02ee8",
-                    "parentID": "5e9415a9b7e89d63ace02ee7",
-                    "body": "hah! Congrats man",
-                    "date_created": "2020-04-13T07:33:08.942Z",
-                    "updatedAt": "2020-04-13T07:33:08.942Z",
-                    "__v": 0
-                },
-                {
-                    "children": [],
-                    "_id": "5e941601b7e89d63ace02ee9",
-                    "parentID": "5e9415a9b7e89d63ace02ee7",
-                    "body": "lol",
-                    "date_created": "2020-04-13T07:34:25.095Z",
-                    "updatedAt": "2020-04-13T07:34:25.095Z",
+                    "_id": "5ea66ef862e1931430026ccd",
+                    "parentID": "5ea66ea262e1931430026ccc",
+                    "body": "first reply to 1st reply",
+                    "author": "5ea447fb7728645a4421240f",
+                    "date_created": "2020-04-27T05:34:48.756Z",
+                    "updatedAt": "2020-04-27T05:34:48.756Z",
                     "__v": 0
                 }
             ],
-            "_id": "5e9415a9b7e89d63ace02ee7",
-            "parentID": "5e9403f0b7e89d63ace02ee6",
-            "body": "Hey it's working",
-            "date_created": "2020-04-13T07:32:57.701Z",
-            "updatedAt": "2020-04-13T07:34:25.108Z",
+            "_id": "5ea66ea262e1931430026ccc",
+            "parentID": "5ea66e8b62e1931430026ccb",
+            "body": "first reply ",
+            "author": "5ea447fb7728645a4421240f",
+            "date_created": "2020-04-27T05:33:22.278Z",
+            "updatedAt": "2020-04-27T05:34:48.760Z",
+            "__v": 0
+        },
+        {
+            "children": [],
+            "_id": "5ea66f0762e1931430026cce",
+            "parentID": "5ea66e8b62e1931430026ccb",
+            "body": "2nd reply to post in subthread1",
+            "author": "5ea447fb7728645a4421240f",
+            "date_created": "2020-04-27T05:35:03.963Z",
+            "updatedAt": "2020-04-27T05:35:03.963Z",
             "__v": 0
         }
     ]
@@ -193,6 +201,7 @@ Not all fields will be editable(date_created,id) and will be simply be used for 
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|Authorisation header|String|Authorization token of the user|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
 
@@ -231,6 +240,11 @@ Endpoint: `/api/posts/{id}`<br>
 Method  : DELETE<br>
 Purpose : Use this API to delete an existing post.<br>
 
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|Authorisation header|String|Authorization token of the user|
+
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
@@ -248,6 +262,8 @@ Response:<br>
 Status codes:<br>
 
 `200 OK`: Occurs when specific post has been deleted<br>
+
+`403 OK`: Occurs if you are not the author of the post<br>
 
 `404 Not Found`: Occurs when requested post doesn't exist<br>
 
@@ -267,6 +283,7 @@ Return parameters:
 |---|---|---|
 |_id|String|The selected post's ID|
 |title|String|The title of the selected post|
+|author|String|The author of the post|
 |body|String|The body of the selected post|
 |date_created|String of ISO time|The local time of the user when the post is created|
 |upvotes_clap|Number|The number of clap upvotes this post has|
@@ -285,7 +302,6 @@ _Example:_<br>
 Body:<br>
 ```
 {
-   "_id": "426",
    "upvote_type": "clap",
    "upvote": true
 }
@@ -294,21 +310,20 @@ Body:<br>
 Response:<br>
 ```
 {
-   "_id": "426",
-   "title": "...",
-   "body": "....",
-   "date_created": "2020-03-12T03:26:09.094Z",
-   "upvotes_clap": 2,
-   "upvotes_laugh": 10,
-   "upvotes_sad": 0,
-   "comments": [
-    {
-      "_id": "1",
-      "body": "....",
-      "date_created": "2020-03-12T07:54:15.094Z",
-      "children": [array of comment objects]
-    }
-  ]
+    "upvotes_clap": 0,
+    "upvotes_laugh": 1,
+    "upvotes_sad": 0,
+    "children": [
+        "5ea448557728645a44212411",
+        "5ea44a207728645a44212413"
+    ],
+    "_id": "5ea447fb7728645a44212410",
+    "title": "Testing 26/04/20",
+    "body": "Testing body :)",
+    "author": "5ea447fb7728645a4421240f",
+    "date_created": "2020-04-25T14:23:55.303Z",
+    "updatedAt": "2020-04-27T06:29:39.470Z",
+    "__v": 0
 }
 ```
 Status codes:<br>
@@ -402,6 +417,11 @@ Endpoint: `/api/comments/{id}`<br>
 Method  : DELETE<br>
 Purpose : Use this API to delete an existing comment. Comments with no children will be entirely deleted. Comments with children will have comment body deleted so we can retain nested structure<br>
 
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|Authorisation header|String|Authorization token of the user|
+
 Return parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
@@ -419,6 +439,7 @@ Response:<br>
 Status codes:<br>
 
 `200 OK`: Occurs when specific comment has been deleted<br>
+
 
 `404 Not Found`: Occurs when requested comment doesn't exist<br>
 
