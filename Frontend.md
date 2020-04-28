@@ -5,6 +5,8 @@ Please have the following software installed on your computer before following a
 
 **[NodeJS](https://nodejs.org/en/)**: Used to run our Javascript code. Note that you'll need a newer version of NodeJS (recommended v12+).
 
+Add your firebase credentials in a '.env' file see **[Fire Base Authentication](https://firebase.google.com/docs/auth)** for instructions on how to set it up.
+
 # Useful Tools
 
 **[React DevTools](https://reactjs.org/blog/2019/08/15/new-react-devtools.html)**: Useful for debugging React components. Get it for [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/), or get the [standalone version](https://reactjs.org/blog/2019/08/15/new-react-devtools.html).
