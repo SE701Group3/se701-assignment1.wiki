@@ -7,6 +7,8 @@ Please have the following software installed on your computer before following a
 
 **[MongoDB](https://docs.mongodb.com/manual/administration/install-community/)**: A NoSQL database that the application uses. Please follow all the instructions in the link provided for your specific OS.
 
+**[Firebase](https://firebase.google.com/docs/auth)**: A cloud-based database provider that we use for authentication. You'll need your server key in order to successfully make requests to your firebase instance.
+
 # Running backend locally
 1. Navigate into `se701-assignment/server` in your terminal
 2. Run `npm install` to install the dependencies for this project
@@ -14,7 +16,9 @@ Please have the following software installed on your computer before following a
 4. Create the `/server/.env` file with the following contents if it doesn't already exist:
    ```
    DATABASE_URL=mongodb://127.0.0.1:27017/
+   SERVICE_ACCOUNT={YOUR_FIREBASE_SERVER_KEY}
    ```
+   See [this page](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) for information on how to generate this key
 5. In a separate terminal tab to where you started MongoDB, run `npm run start`
 6. If everything is successful, you should see the following message 🎉🎉
 
