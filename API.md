@@ -11,6 +11,7 @@ Return Parameters:
 |post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
+|post.author|String|The id of the post's author|
 |post.sub_thread|String|The sub thread the post belongs to|
 |post.upvotes_clap|Number|The number of clap upvotes this post has|
 |post.upvotes_laugh|Number|The number of laugh upvotes this post has|
@@ -71,7 +72,7 @@ Return parameters:
 |post._id|String|The post id|
 |post.title|String|The post title|
 |post.body|String|The post body|
-|post.author|String|The author's id|
+|post.author|String|The id of the post's author|
 |post.upvotes_clap|Number|The number of clap upvotes this post has|
 |post.upvotes_laugh|Number|The number of laugh upvotes this post has|
 |post.upvotes_sad|Number|The number of sad upvotes this post has|
@@ -126,6 +127,7 @@ Return parameters:
 |_id|String|The selected post's ID|
 |title|String|The title of the selected post|
 |body|String|The body of the selected post|
+|post.author|String|The id of the post's author|
 |date_created|String of ISO time|The local time of the user when the post is created|
 |upvotes_clap|Number|The number of clap upvotes this post has|
 |upvotes_laugh|Number|The number of laugh upvotes this post has|
@@ -275,6 +277,7 @@ Purpose : Use this API to upvote an existing post.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|Authorisation header|String|Authorization token of the user|
 |upvote_type|String|The upvote type;"clap","laugh","sad"|
 |upvote|Bool|Whether this is an upvote or a downvote. '1'-upvote, '0'-downvote|
 
@@ -342,6 +345,7 @@ Purpose : Use this API to transmit a new comment to the server.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|Authorisation header|String|Authorization token of the user|
 |parentID |String|The ID of the comment.|
 |body|String|The body of the comment.|
 
@@ -373,6 +377,48 @@ Status codes:<br>
 
 `400 Bad Request`: Occurs when request is missing information<br>
 
+## Get a Single Comment
+Endpoint: `/api/comments/{id}`<br>
+Method  : GET<br>
+Purpose : Use this API to retrieve information of an existing comment.<br>
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|comments._id|String|The comment id|
+|posts._id|String|The post id|
+|comments.body|String|The comment body|
+|users._id|String|The id of author of comment|
+|comments.date_created|String of ISO time|The local time of the user when this comment was created|
+|comments.updatedAt|String of ISO time|The local time of the user when this comment was updated|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+`GET /api/comments/5ea44a207728645a44212413`<br>
+
+Response:<br>
+```
+{
+    "children": [
+        "5ea448687728645a44212412"
+    ],
+    "_id": "5ea448557728645a44212411",
+    "parentID": "5ea447fb7728645a44212410",
+    "body": "Yea seems to be working with the authentication ",
+    "author": "5ea447fb7728645a4421240f",
+    "date_created": "2020-04-25T14:25:25.657Z",
+    "updatedAt": "2020-04-25T14:25:44.042Z",
+    "__v": 0
+}
+```
+Status codes:<br>
+
+`201 OK`: Occurs when specific comment has been retrieved<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
+`404 Not Found`: Occurs when requested comment doesn't exist<br>
+
 ## Update Comment
 Endpoint: `/api/comments/{id}`<br>
 Method  : PUT<br>
@@ -381,6 +427,7 @@ Purpose : Use this API to edit an existing comment.<br>
 Send parameters:
 |Parameter Name|Format|Purpose|
 |---|---|---|
+|Authorisation header|String|Authorization token of the user|
 |commentBody|String|The new body text of the selected comment|
 
 Return parameters:
