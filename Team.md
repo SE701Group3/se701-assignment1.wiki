@@ -43,7 +43,7 @@ Development was continued by Group 3:
 | Kungeng Wu | @Kwu849 | Frontend |
 | Liam Caldwell | @ljcnz | Backend  Testing |
 | Miles Erwin-Atmore | @merw957 | Backend |
-| Ming Chen | @MingChen91 | Backend, Team Lead |
+| Ming Chen | @MingChen91 | Backend Team Lead |
 | Mohammad Hassaan Mirza | @mmir415 | Project Leader |
 | Nidhinesh Nand | @nidhineshnand | Frontend |
 | Rajan Gupta | @RajanGuptaNZ | Backend |
