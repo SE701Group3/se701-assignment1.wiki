@@ -30,12 +30,23 @@ Development was continued by Group 3:
 
 | Name                              | GitHub Username              | General Contribution      |
 |:----------------------------------|:-----------------------------|:--------------------------|
+| Aditya Krishnan | @Akrya | Frontend |
 | Ahmad Umar | @ahmadumar020 | Documentation |
+| Alex Kim | @kkim534 | Frontend |
+| Brian Ngyuen | @Sabatr | Frontend Team Lead |
+| Chuyang Chen | @saddboys | Frontend |
 | Elliot Warner | @ElliotW1999 | Backend Testing|
+| Eric Leung | @itsercleung | Backend Testing|
+| George McErlean | @George-E-M | Frontend |
 | Grace Cocks | @gracecocks | Backend |
 | Jacob Allen | @jacoballen4534 | Backend |
+| Kungeng Wu | @Kwu849 | Frontend |
 | Liam Caldwell | @ljcnz | Backend  Testing|
 | Miles Erwin-Atmore | @merw957 | Backend |
-| Ming Chen | @MingChen91 | Backend |
+| Ming Chen | @MingChen91 | Backend, Team Lead |
+| Mohammad Hassaan Mirza | @mmir415 | Project Leader |
+| Nidhinesh Nand | @nidhineshnand | Frontend |
 | Rajan Gupta | @RajanGuptaNZ | Backend |
+| Tim Shi | @Codartizan | Frontend |
+| Summer Ren | @jren791 | Frontend |
 | William Shin | @wshin387 | Backend |
