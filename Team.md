@@ -35,13 +35,13 @@ Development was continued by Group 3:
 | Alex Kim | @kkim534 | Frontend |
 | Brian Ngyuen | @Sabatr | Frontend Team Lead |
 | Chuyang Chen | @saddboys | Frontend |
-| Elliot Warner | @ElliotW1999 | Backend Testing|
-| Eric Leung | @itsercleung | Backend Testing|
+| Elliot Warner | @ElliotW1999 | Backend Testing |
+| Eric Leung | @itsercleung | Frontend |
 | George McErlean | @George-E-M | Frontend |
 | Grace Cocks | @gracecocks | Backend |
 | Jacob Allen | @jacoballen4534 | Backend |
 | Kungeng Wu | @Kwu849 | Frontend |
-| Liam Caldwell | @ljcnz | Backend  Testing|
+| Liam Caldwell | @ljcnz | Backend  Testing |
 | Miles Erwin-Atmore | @merw957 | Backend |
 | Ming Chen | @MingChen91 | Backend, Team Lead |
 | Mohammad Hassaan Mirza | @mmir415 | Project Leader |
