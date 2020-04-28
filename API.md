@@ -443,4 +443,212 @@ Status codes:<br>
 
 `404 Not Found`: Occurs when requested comment doesn't exist<br>
 
+# subThreads
+
+## Get All subThreads
+
+Endpoint: `/api/subThreads`<br>
+Method  : GET<br>
+Purpose : Use this API to load all subThreads stored on the server.<br>
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|subThreads._id|String|The post id|
+|subThreads.title|String|The post title|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+`GET /api/subThreads`<br>
+
+Response:<br>
+```
+    {
+     "_id": "5e93e3698f5c4726a7bc135e",
+     "title": "SubThread3"
+    },
+    {
+      "_id": "5e93e3698f5c4726a7bc135f",
+      "title": "SubThread2"
+    }
+```
+Status codes:<br>
+
+`200 OK`: Occurs when all subThreads have been found and returned in the response<br>
+
+`500 Internal Server Error`: Occurs when the request was unsuccessful<br>
+
+## New subThread
+Endpoint: `/api/subThreads`<br>
+Method  : POST<br>
+Purpose : Use this API to transmit a new subThreads to the server.<br>
+
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|title|String|The title of the post|
+
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|subThreads._id|String|The subThread id|
+|subThreads.title|String|The subThread title|
+|subThreads.date_created|String of ISO time|The local time of the user when this subThread was created|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+`POST /api/posts`<br>
+
+Body:<br>
+```
+{
+  "title": "New subThread",
+}
+```
+
+Response:<br>
+```
+{
+    "posts": [],
+    "_id": "5ea829de1ae3054390960647",
+    "title": "New subThread via POSTMAN",
+    "date_created": "2020-04-27T13:04:30.975Z",
+    "updatedAt": "2020-04-27T13:04:30.975Z",
+    "__v": 0
+}
+```
+Status codes:<br>
+
+`201 Created`: Occurs when the new post is successfully created and saved to MongoDB<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
+
+# Users
+
+## Get User Details
+
+Endpoint: `/api/users/{id}`<br>
+Method  : GET<br>
+Purpose : Use this API to load all the details and activity of the user stored on the server.<br>
+
+Return Parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|users._id|String|The user's id|
+|users.name|String|The user's title|
+|users.post|String|The id's of posts the user has created|
+|user.comments|String|The id's of comments the user has created|
+|users.upvotes_clap|Number|The id's of clap upvotes the user has|
+|users.upvotes_laugh|Number|The id's of laugh upvotes the user has|
+|users.upvotes_sad|Number|The id's of sad upvotes the user has|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example_:<br>
+`GET /api/users/5ea447fb7728645a4421240f`
+
+Response:<br>
+```
+{
+    "votes": {
+        "claps": [
+            "5ea4502d7728645a44212415"
+        ],
+        "laughs": [
+            "5ea447fb7728645a44212410",
+            "5ea4502d7728645a44212415"
+        ],
+        "sads": []
+    },
+    "name": "Ahmad",
+    "posts": [
+        "5ea447fb7728645a44212410",
+        "5ea4502d7728645a44212415",
+        "5ea452a27728645a44212417",
+        "5ea66e8b62e1931430026ccb",
+        "5ea670b762e1931430026cd0",
+        "5ea670d762e1931430026cd1"
+    ],
+    "comments": [
+        "5ea448557728645a44212411",
+        "5ea448687728645a44212412",
+        "5ea44a207728645a44212413",
+        "5ea44a397728645a44212414",
+        "5ea66ea262e1931430026ccc",
+        "5ea66ef862e1931430026ccd",
+        "5ea66f0762e1931430026cce",
+        "5ea7bb80ddef600968862ef9",
+        "5ea7bbc1ddef600968862efa",
+        "5ea7bbe3ddef600968862efb"
+    ],
+    "_id": "5ea447fb7728645a4421240f",
+    "email": "auma020@aucklanduni.ac.nz",
+    "__v": 0
+}
+```
+Status codes:<br>
+
+`200 OK`: Occurs when all posts have been found and returned in the response<br>
+
+`400 Bad Request`: Occurs when requested request is invalid<br>
+
+`404 Not Found`: Occurs when requested user does not exist<br>
+
+
+## New User
+
+Endpoint: `/api/users`<br>
+Method  : POST<br>
+Purpose : Use this API to transmit a new user to the server.<br>
+
+Send parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|email |String|The email of the users.|
+
+Return parameters:
+|Parameter Name|Format|Purpose|
+|---|---|---|
+|users._id|String|The user's id|
+|users.name|String|The user's title|
+|users.post|String|The id's of posts the user has created|
+|user.comments|String|The id's of comments the user has created|
+|users.upvotes_clap|Number|The id's of clap upvotes the user has|
+|users.upvotes_laugh|Number|The id's of laugh upvotes the user has|
+|users.upvotes_sad|Number|The id's of sad upvotes the user has|
+|message (optional)|String|Contains error message (if applicable)|
+
+_Example:_<br>
+POST `/api/users`<br>
+
+Body:<br>
+```
+{
+  "email": "....."
+}
+```
+
+Response:<br>
+```
+{
+    "votes": {
+        "claps": [],
+        "laughs": [],
+        "sads": []
+    },
+    "name": "",
+    "posts": [],
+    "comments": [],
+    "_id": "5ea82d8b1ae3054390960648",
+    "email": "abc123@aucklanduni.ac.nz",
+    "__v": 0
+}
+```
+Status codes:<br>
+
+`201 Created`: Occurs when the new comment is successfully created and saved to MongoDB<br>
+
+`400 Bad Request`: Occurs when request is missing information<br>
+
 
