@@ -1,5 +1,4 @@
-There is a large team involved in the Threader project. Below is a list of the contributors and their contributions.
-Group 6
+There is a large team involved in the Threader project. Below is a list of the contributors and their contributions.Development was started by Group 6 : 
 
 | Name                              | GitHub Username              | General Contribution      |
 |:----------------------------------|:-----------------------------|:--------------------------|
@@ -26,7 +25,7 @@ Group 6
 | William Li | @TwelveHertz | Frontend |
 | Andrew Hu | @andrewh318 | Backend |
 
-Development was continued by: Group 3 
+Development was continued by Group 3 
 
 | Name                              | GitHub Username              | General Contribution      |
 |:----------------------------------|:-----------------------------|:--------------------------|
